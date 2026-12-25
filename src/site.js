@@ -3,14 +3,6 @@ const topic = document.querySelector('#topic');
 const wanted = new URLSearchParams(location.search).get('topic');
 if (topic && [...topic.options].some(o => o.value === wanted)) topic.value = wanted;
 
-// Tapping the clay sends a ripple through the rings.
-const clay = document.querySelector('.hero .clay');
-clay?.addEventListener('pointerdown', () => {
-  clay.classList.remove('ripple');
-  void clay.getBoundingClientRect();
-  clay.classList.add('ripple');
-});
-
 for (const form of document.querySelectorAll('form[data-form]')) {
   form.addEventListener('submit', async event => {
     const status = form.querySelector('.status');

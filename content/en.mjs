@@ -1,11 +1,10 @@
 export default {
   code: 'en', other: 'tr', otherLabel: 'Türkçe', skip: 'Skip to content',
-  pages: { home: 'index.html', eft: 'eft.html', about: 'about.html', services: 'services.html', blog: 'blog.html', post: 'rewriting-a-memory.html', contact: 'contact.html', legal: 'legal.html' },
-  nav: { eft: 'EFT', about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
+  pages: { home: 'index.html', about: 'about.html', services: 'services.html', blog: 'blog.html', post: 'rewriting-a-memory.html', contact: 'contact.html', legal: 'legal.html' },
+  nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
   meta: {
     home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom and free monthly group sessions for stress management and self-regulation.'],
-    eft: ['What is EFT?', 'What EFT tapping is, where the tapping points are and how it can support you with stress, stubborn patterns and creative blocks.'],
     about: ['About me', 'From ceramics and academia to EFT: the story behind TapAndGround.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
@@ -14,12 +13,12 @@ export default {
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
   hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT tapping sessions via Zoom, and a free online group session every month.', cta: 'Request a free intro call', second: 'What is EFT?' },
-  what: { more: 'Read more about EFT', title: 'What is EFT?', body: [
+  what: { title: 'What is EFT?', body: [
     'The Emotional Freedom Technique, briefly referred to as “EFT,” was developed in the 1990s by Gary Craig. EFT is a tool that can help you notice challenging emotions and recurring behavior and thought patterns, and cope with them in new ways.',
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',
     'EFT does not eliminate life’s challenges overnight. However, it offers an opportunity to pause in stressful moments and turn inward. It creates a safe space for you to gather your thoughts, reconnect with yourself, and move forward with conscious steps toward who you want to be.'] },
   points: { title: 'The tapping points', alt: 'Line drawing of a head, upper body and hand with nine numbered tapping points', list: ['Side of the hand', 'Eyebrow', 'Side of the eye', 'Under the eye', 'Under the nose', 'Chin', 'Collarbone', 'Under the arm', 'Top of the head'] },
-  help: { more: 'See how I can support you', title: 'How can I help you?', body: [
+  help: { title: 'How can I help you?', body: [
     'As someone who has personally experienced the challenges of academic research, artistic creation, and starting from scratch in a new country, I know very well how draining chronic stress, perfectionism, and self-doubt can be.',
     'Today, as a Performance Coach and Accredited Certified EFT Practitioner, I can support you in managing major life transitions and periods of intense pressure in these areas:'],
     areas: [

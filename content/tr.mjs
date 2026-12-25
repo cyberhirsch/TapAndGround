@@ -1,11 +1,10 @@
 export default {
   code: 'tr', other: 'en', otherLabel: 'English', skip: 'İçeriğe geç',
-  pages: { home: 'index.html', eft: 'eft.html', about: 'hakkimda.html', services: 'hizmetler.html', blog: 'blog.html', post: 'bir-aninin-yeniden-yazilisi.html', contact: 'iletisim.html', legal: 'yasal.html' },
-  nav: { eft: 'EFT', about: 'Hakkımda', services: 'Hizmetler', blog: 'Blog', contact: 'İletişim' },
+  pages: { home: 'index.html', about: 'hakkimda.html', services: 'hizmetler.html', blog: 'blog.html', post: 'bir-aninin-yeniden-yazilisi.html', contact: 'iletisim.html', legal: 'yasal.html' },
+  nav: { about: 'Hakkımda', services: 'Hizmetler', blog: 'Blog', contact: 'İletişim' },
   legalLink: 'Impressum ve Gizlilik Politikası',
   meta: {
     home: ['Çevrimiçi EFT seansları', 'Stres yönetimi ve öz düzenleme için Zoom üzerinden birebir EFT seansları ve aylık ücretsiz grup seansları.'],
-    eft: ['EFT Nedir?', 'EFT nedir, vuruş noktaları nerededir ve stres, inatçı kalıplar ve yaratıcı blokajlar konusunda size nasıl destek olabilir?'],
     about: ['Hakkımda', 'Seramik ve akademiden EFT’ye: TapAndGround’un hikâyesi.'],
     services: ['Hizmetler ve ücretler', 'Ücretsiz ilk danışma görüşmesi, 60 dakikalık bireysel EFT seansları, 3 seans paketi ve aylık ücretsiz çevrimiçi seanslar.'],
     blog: ['Blog', 'EFT, anılar ve öz düzenleme üzerine kişisel yazılar.'],
@@ -14,12 +13,12 @@ export default {
     legal: ['Impressum ve Gizlilik Politikası', 'Yasal bilgiler ve gizlilik politikası.'],
   },
   hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'Zoom üzerinden birebir EFT seansları ve ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin', second: 'EFT nedir?' },
-  what: { more: 'EFT hakkında daha fazlası', title: 'EFT Nedir?', body: [
+  what: { title: 'EFT Nedir?', body: [
     'Kısaca “EFT” olarak adlandırılan Duygusal Özgürleşme Tekniği (Emotional Freedom Technique), 1990’larda Gary Craig tarafından geliştirildi. EFT, zorlayıcı duyguları, tekrar eden davranış ve düşünce kalıplarını fark etmenize ve onlarla yeni yollarla başa çıkmanıza destek olabilecek bir araçtır.',
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
     'EFT, hayatın zorluklarını bir gecede ortadan kaldırmaz. Ancak stresli anlarda durup kendinize dönmeniz için bir fırsat sunar. Zihninizi toparlamanız, kendinizle yeniden temas kurmanız ve olmak istediğiniz kişiye doğru bilinçli adımlarla ilerlemeniz için güvenli bir alan yaratır.'] },
   points: { title: 'Vuruş noktaları', alt: 'Dokuz numaralı vuruş noktasını gösteren baş, üst beden ve el çizimi', list: ['Elin yan tarafı', 'Kaş başlangıcı', 'Göz kenarı', 'Göz altı', 'Burun altı', 'Çene', 'Köprücük kemiği', 'Kol altı', 'Başın tepesi'] },
-  help: { more: 'Nasıl destek olabileceğimi görün', title: 'Size nasıl yardımcı olabilirim?', body: [
+  help: { title: 'Size nasıl yardımcı olabilirim?', body: [
     'Akademik araştırmaların, sanatsal üretimin ve yeni bir ülkede sıfırdan başlamanın getirdiği zorlukları bizzat deneyimlemiş biri olarak; kronik stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olduğunu çok iyi biliyorum.',
     'Bugün bir Performans Koçu ve Akredite Sertifikalı EFT Uygulayıcısı (Accredited Certified EFT Practitioner) olarak; büyük yaşam geçişlerini ve yoğun baskı dönemlerini yönetmeniz için size şu alanlarda destek olabilirim:'],
     areas: [

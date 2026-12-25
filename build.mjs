@@ -14,20 +14,6 @@ const paras = list => list.map(p => p.startsWith('> ') ? `<blockquote><p>${esc(p
 /* ---------- drawings ---------- */
 const logo = `<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="5.5" fill="var(--flamingo)"/><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 20h34"/><path d="M12.5 24.5a7.5 6 0 0 0 15 0"/><path d="M6.5 24.5a13.5 11.5 0 0 0 27 0"/></g></svg>`;
 
-// Throwing rings, as a potter's fingers leave them in clay. Slightly uneven on purpose.
-function ring(r, seed, wobble) {
-  const n = 72, pts = [];
-  for (let i = 0; i < n; i++) {
-    const a = i / n * Math.PI * 2;
-    const k = r + wobble * (Math.sin(a * 2 + seed) * .6 + Math.sin(a * 3 + seed * 2.3) * .4);
-    pts.push([300 + Math.cos(a) * k, 300 + Math.sin(a) * k]);
-  }
-  const mid = (p, q) => `${((p[0] + q[0]) / 2).toFixed(1)} ${((p[1] + q[1]) / 2).toFixed(1)}`;
-  return `M${mid(pts[n - 1], pts[0])}` + pts.map((p, i) => `Q${p[0].toFixed(1)} ${p[1].toFixed(1)} ${mid(p, pts[(i + 1) % n])}`).join('') + 'Z';
-}
-const radii = [28, 58, 86, 118, 146, 180, 208, 240, 266];
-const clay = `<svg class="clay" viewBox="0 0 600 600" aria-hidden="true"><path class="disc" d="${ring(292, 1.2, 5)}"/>${radii.map((r, i) => `<path class="ring" style="--i:${i}" stroke-width="${[3, 7, 3, 9, 4, 6, 3, 10, 3][i]}" d="${ring(r, i * .55 + .4, 2 + i * .5)}"/>`).join('')}<circle class="tap" cx="300" cy="300" r="13"/></svg>`;
-
 const dots = [[52, 372], [298, 160], [396, 196], [278, 228], [320, 257], [320, 303], [280, 402], [438, 536], [320, 72]];
 const figure = t => `<svg class="figure" viewBox="0 0 560 620" role="img" aria-label="${esc(t.points.alt)}">
 <path class="body" d="M282 290v62c0 20-14 30-40 38l-58 19c-40 14-58 42-62 86l-10 125h416l-10-125c-4-44-22-72-62-86l-58-19c-26-8-40-18-40-38v-62z"/>
@@ -95,16 +81,13 @@ ${main}
 
 /* ---------- pages ---------- */
 const pages = {
-  home: t => `<section class="hero"><div class="wrap"><div class="hero-text"><h1>${esc(t.hero.title)}</h1><p>${esc(t.hero.text)}</p><p class="actions"><a class="button" href="${t.pages.contact}?topic=intro">${esc(t.hero.cta)}</a><a class="more" href="${t.pages.eft}">${esc(t.hero.second)}</a></p></div></div>${clay}</section>
-<section class="teaser wrap"><h2>${esc(t.what.title)}</h2><div><p>${esc(t.what.body[0])}</p><a class="more" href="${t.pages.eft}">${esc(t.what.more)}</a></div></section>
-<section class="help"><div class="wrap meet"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><div><h2>${esc(t.help.title)}</h2><p>${esc(t.help.body[0])}</p><a class="more" href="${t.pages.eft}#help">${esc(t.help.more)}</a>${eftLogo}</div></div></section>
-${invite(t)}`,
-  eft: t => `<section class="what wrap"><div class="prose"><h1>${esc(t.what.title)}</h1>${paras(t.what.body)}</div>
-<div class="points">${figure(t)}<div><h2>${esc(t.points.title)}</h2><ol>${t.points.list.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div></div></section>
-<section class="help" id="help"><div class="wrap"><div class="help-intro"><h2>${esc(t.help.title)}</h2>${paras(t.help.body)}</div>${eftLogo}
+  home: t => `<section class="hero"><img src="../images/landscape.jpg" width="1495" height="672" alt="" fetchpriority="high"><div class="wrap"><div class="hero-text"><h1>${esc(t.hero.title)}</h1><p>${esc(t.hero.text)}</p><p class="actions"><a class="button" href="${t.pages.contact}?topic=intro">${esc(t.hero.cta)}</a><a class="more" href="#eft">${esc(t.hero.second)}</a></p></div></div></section>
+<section class="what wrap" id="eft"><div class="prose"><h2>${esc(t.what.title)}</h2>${paras(t.what.body)}</div>
+<div class="points">${figure(t)}<div><h3>${esc(t.points.title)}</h3><ol>${t.points.list.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div></div></section>
+<section class="help"><div class="wrap"><div class="help-intro"><h2>${esc(t.help.title)}</h2>${paras(t.help.body)}</div>${eftLogo}
 <dl>${t.help.areas.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></div></section>
 ${invite(t)}`,
-  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><figcaption><strong>${esc(c.ownerName)}</strong><br>${esc(t.about.credential)}</figcaption>${eftLogo}</figure>
+  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><figcaption><strong>${esc(c.ownerName)}</strong><br>${esc(t.about.credential)}</figcaption></figure>
 <div class="prose"><h1>${esc(t.about.title)}</h1>${paras(t.about.intro)}<h2>${esc(t.about.storyTitle)}</h2>${paras(t.about.story)}</div></div>${invite(t)}`,
   services: t => `<div class="wrap services"><div class="lead"><h1>${esc(t.services.title)}</h1><div>${paras(t.services.body)}</div></div>
 <ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>
@@ -133,6 +116,8 @@ function legalBody(code) {
 rmSync('dist', { recursive: true, force: true });
 for (const d of ['en', 'tr', 'de']) mkdirSync(`dist/${d}`, { recursive: true });
 for (const t of Object.values(langs)) for (const key of Object.keys(t.pages)) writeFileSync(`dist/${t.code}/${t.pages[key]}`, page(t, key, pages[key](t)));
+// The former EFT page is now the home page; keep its old address working.
+for (const l of ['en', 'tr']) writeFileSync(`dist/${l}/eft.html`, `<!DOCTYPE html><html lang="${l}"><meta charset="utf-8"><title>${c.siteName}</title><meta http-equiv="refresh" content="0; url=index.html#eft"><a href="index.html#eft">${c.siteName}</a></html>`);
 writeFileSync('dist/de/impressum.html', `${head('de', `Impressum & Datenschutz | ${c.siteName}`, 'Impressum und Datenschutzerklärung.', '../')}
 <body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${logo}<span>${c.siteName}</span></a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
 writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
