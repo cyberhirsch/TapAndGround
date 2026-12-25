@@ -12,7 +12,7 @@ const ph = (v, label) => v ? esc(v) : (todos.add(label), `<mark class="todo">[${
 const paras = list => list.map(p => p.startsWith('> ') ? `<blockquote><p>${esc(p.slice(2))}</p></blockquote>` : `<p>${esc(p)}</p>`).join('\n');
 
 /* ---------- drawings ---------- */
-const logo = `<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="5.5" fill="var(--flamingo)"/><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 20h34"/><path d="M12.5 24.5a7.5 6 0 0 0 15 0"/><path d="M6.5 24.5a13.5 11.5 0 0 0 27 0"/></g></svg>`;
+const logo = `<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="5.5" fill="var(--apricot)"/><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 20h34"/><path d="M12.5 24.5a7.5 6 0 0 0 15 0"/><path d="M6.5 24.5a13.5 11.5 0 0 0 27 0"/></g></svg>`;
 
 const dots = [[52, 372], [298, 160], [396, 196], [278, 228], [320, 257], [320, 303], [280, 402], [438, 536], [320, 72]];
 const figure = t => `<svg class="figure" viewBox="0 0 560 620" role="img" aria-label="${esc(t.points.alt)}">
@@ -34,7 +34,7 @@ const head = (lang, title, desc, prefix, alt = '') => `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#d3e9e7">
+<meta name="theme-color" content="#eadde4">
 <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${prefix}style.css">
 ${alt}</head>`;
@@ -87,7 +87,7 @@ const pages = {
 <section class="help"><div class="wrap"><div class="help-intro"><h2>${esc(t.help.title)}</h2>${paras(t.help.body)}</div>${eftLogo}
 <dl>${t.help.areas.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></div></section>
 ${invite(t)}`,
-  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><figcaption><strong>${esc(c.ownerName)}</strong><br>${esc(t.about.credential)}</figcaption></figure>
+  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><figcaption><strong>${esc(c.ownerName)}</strong></figcaption></figure>
 <div class="prose"><h1>${esc(t.about.title)}</h1>${paras(t.about.intro)}<h2>${esc(t.about.storyTitle)}</h2>${paras(t.about.story)}</div></div>${invite(t)}`,
   services: t => `<div class="wrap services"><div class="lead"><h1>${esc(t.services.title)}</h1><div>${paras(t.services.body)}</div></div>
 <ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>
@@ -123,7 +123,7 @@ writeFileSync('dist/de/impressum.html', `${head('de', `Impressum & Datenschutz |
 writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
 <body class="choose"><script>location.replace((navigator.language||'').toLowerCase().startsWith('tr')?'tr/index.html':'en/index.html')</script>
 <main>${logo}<h1>${c.siteName}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
-writeFileSync('dist/favicon.svg', logo.replace('<svg class="logo"', '<svg xmlns="http://www.w3.org/2000/svg"').replace('var(--flamingo)', '#eda892').replace('currentColor', '#24403f'));
+writeFileSync('dist/favicon.svg', logo.replace('<svg class="logo"', '<svg xmlns="http://www.w3.org/2000/svg"').replace('var(--apricot)', '#e0a08c').replace('currentColor', '#3b2733'));
 for (const f of ['style.css', 'site.js']) copyFileSync(`src/${f}`, `dist/${f}`);
 cpSync('src/images', 'dist/images', { recursive: true });
 console.log(`Built dist/. Placeholders still on the site (in all languages):\n${[...todos].map(x => ' - ' + x).join('\n') || ' nothing'}`);
