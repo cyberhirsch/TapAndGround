@@ -8,4 +8,4 @@ Static website in English and Turkish, with the Impressum and privacy policy als
 - `src/`: styles, script and images
 - `node build.mjs`: builds the site into `dist/` and lists what is still missing
 
-Upload the contents of `dist/` to any web host.
+Every push to `main` builds the site and publishes it with GitHub Pages.

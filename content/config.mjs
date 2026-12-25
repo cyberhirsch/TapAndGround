@@ -2,7 +2,7 @@
 // site as highlighted placeholders, so nothing is forgotten before launch.
 export default {
   siteName: 'TapAndGround',
-  siteUrl: '',            // e.g. https://tapandground.com (once there is a domain)
+  siteUrl: 'https://cyberhirsch.github.io/TapAndGround', // change when there is a domain
 
   // Legally required in the Impressum
   ownerName: 'Güler Hirsch',
@@ -12,7 +12,7 @@ export default {
   city: '83278 Traunstein',
   taxNote: '',             // VAT ID, or a small-business (§ 19 UStG) note, if applicable
 
-  hostingProvider: '',     // name and address, for the privacy policy
+  hostingProvider: 'GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA)',
 
   // Contact form: the URL of a form service. If empty but `email` is set,
   // the form opens a ready-written email in the visitor's mail app instead.
