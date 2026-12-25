@@ -30,7 +30,7 @@ export default {
   services: { title: 'Hizmetler', body: [
     'Zoom video üzerinden birebir seanslar sunuyorum. Her oturum genellikle 60 dakika sürüyor, ancak aceleye gelmemek için 75 dakikayı ayırmanızı öneririm. Birlikte geçirdiğimiz süre boyunca, öz düzenleme amacıyla bunu günlük yaşamınıza kolayca entegre edebilmeniz için EFT’yi günlük hayatınızda nasıl kullanabileceğinizi göstereceğim.',
     'Yeni alışkanlıklar oluşturmak ve daha derin tıkanıklıkları ortadan kaldırmak zaman aldığından, EFT tek seferlik bir randevu yerine birden fazla seansta devam eden bir süreç olarak en iyi sonucu verir.',
-    'Seansları Türkçe ve İngilizce olarak sunuyorum.'],
+    'Seansları Türkçe ve İngilizce olarak hizmetinize sunuyorum.'],
     offers: [
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
       { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 euro', cta: 'Seans için yazın' },
