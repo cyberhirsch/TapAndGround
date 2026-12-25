@@ -43,7 +43,7 @@ nav a[aria-current] { box-shadow: inset 0 -3px var(--apricot); }
 .hero-text { max-width: 38rem; }
 .hero-text p { font-size: 1.25rem; line-height: 1.5; margin: 1.5rem 0 0; max-width: 28rem; }
 .hero-text .actions { font-size: 1.0625rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 2.2rem; max-width: none; }
-.hero .more { color: #fff; } .hero :focus-visible { outline-color: #fff; }
+.hero :focus-visible { outline-color: #fff; }
 
 .what { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem clamp(2.5rem, 6vw, 5.5rem); align-items: start; margin-block: clamp(3rem, 7vw, 6rem) var(--gap); }
 .prose h2 { margin-bottom: 1.4rem; }

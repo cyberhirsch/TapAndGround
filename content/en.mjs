@@ -12,7 +12,7 @@ export default {
     contact: ['Contact', 'Ask a question or request a free, no-pressure intro call.'],
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
-  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT tapping sessions via Zoom, and a free online group session every month.', cta: 'Request a free intro call', second: 'What is EFT?' },
+  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT tapping sessions via Zoom, and a free online group session every month.', cta: 'Request a free intro call' },
   what: { title: 'What is EFT?', body: [
     'The Emotional Freedom Technique, briefly referred to as “EFT,” was developed in the 1990s by Gary Craig. EFT is a tool that can help you notice challenging emotions and recurring behavior and thought patterns, and cope with them in new ways.',
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',

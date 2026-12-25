@@ -81,7 +81,7 @@ ${main}
 
 /* ---------- pages ---------- */
 const pages = {
-  home: t => `<section class="hero"><img src="../images/landscape.jpg" width="1495" height="672" alt="" fetchpriority="high"><div class="wrap"><div class="hero-text"><h1>${esc(t.hero.title)}</h1><p>${esc(t.hero.text)}</p><p class="actions"><a class="button" href="${t.pages.contact}?topic=intro">${esc(t.hero.cta)}</a><a class="more" href="#eft">${esc(t.hero.second)}</a></p></div></div></section>
+  home: t => `<section class="hero"><img src="../images/landscape.jpg" width="1495" height="672" alt="" fetchpriority="high"><div class="wrap"><div class="hero-text"><h1>${esc(t.hero.title)}</h1><p>${esc(t.hero.text)}</p><p class="actions"><a class="button" href="${t.pages.contact}?topic=intro">${esc(t.hero.cta)}</a></p></div></div></section>
 <section class="what wrap" id="eft"><div class="prose"><h2>${esc(t.what.title)}</h2>${paras(t.what.body)}</div>
 <div class="points">${figure(t)}<div><h3>${esc(t.points.title)}</h3><ol>${t.points.list.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div></div></section>
 <section class="help"><div class="wrap"><div class="help-intro"><h2>${esc(t.help.title)}</h2>${paras(t.help.body)}</div>${eftLogo}

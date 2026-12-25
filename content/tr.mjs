@@ -12,7 +12,7 @@ export default {
     contact: ['İletişim', 'Soru sorun veya ücretsiz bir tanışma görüşmesi isteyin.'],
     legal: ['Impressum ve Gizlilik Politikası', 'Yasal bilgiler ve gizlilik politikası.'],
   },
-  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'Zoom üzerinden birebir EFT seansları ve ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin', second: 'EFT nedir?' },
+  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'Zoom üzerinden birebir EFT seansları ve ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
   what: { title: 'EFT Nedir?', body: [
     'Kısaca “EFT” olarak adlandırılan Duygusal Özgürleşme Tekniği (Emotional Freedom Technique), 1990’larda Gary Craig tarafından geliştirildi. EFT, zorlayıcı duyguları, tekrar eden davranış ve düşünce kalıplarını fark etmenize ve onlarla yeni yollarla başa çıkmanıza destek olabilecek bir araçtır.',
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
