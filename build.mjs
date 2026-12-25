@@ -14,6 +14,8 @@ const paras = list => list.map(p => p.startsWith('> ') ? `<blockquote><p>${esc(p
 /* ---------- drawings ---------- */
 const logo = `<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="5.5" fill="var(--apricot)"/><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 20h34"/><path d="M12.5 24.5a7.5 6 0 0 0 15 0"/><path d="M6.5 24.5a13.5 11.5 0 0 0 27 0"/></g></svg>`;
 
+const brand = tagline => `${logo}<span class="name">${esc(c.siteName)}<small>${esc(tagline)}</small></span>`;
+
 const dots = [[52, 372], [298, 160], [396, 196], [278, 228], [320, 257], [320, 303], [280, 402], [438, 536], [320, 72]];
 const figure = t => `<svg class="figure" viewBox="0 0 560 620" role="img" aria-label="${esc(t.points.alt)}">
 <path class="body" d="M282 290v62c0 20-14 30-40 38l-58 19c-40 14-58 42-62 86l-10 125h416l-10-125c-4-44-22-72-62-86l-58-19c-26-8-40-18-40-38v-62z"/>
@@ -53,7 +55,7 @@ function page(t, key, main) {
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html">${logo}<span>${c.siteName}</span></a>
+<a class="brand" href="index.html">${brand(t.tagline)}</a>
 <nav>${Object.entries(t.nav).map(([k, v]) => `<a href="${t.pages[k]}"${k === current ? ' aria-current="page"' : ''}>${esc(v)}</a>`).join('')}</nav>
 <a class="lang" lang="${o.code}" hreflang="${o.code}" href="../${o.code}/${o.pages[key]}">${t.otherLabel}</a>
 </div></header>
@@ -71,7 +73,7 @@ ${main}
 </form></div></section>
 <div class="wrap foot">
 <p class="disclaimer"><strong>${esc(t.disclaimer[0])}:</strong> ${esc(t.disclaimer[1])}</p>
-<p class="legal-link"><span>© ${c.siteName}</span><a href="${t.pages.legal}">${esc(t.legalLink)}</a><a lang="de" hreflang="de" href="../de/impressum.html">Deutsch: Impressum & Datenschutz</a></p>
+<p class="legal-link"><span>© ${esc(c.siteName)}</span><a href="${t.pages.legal}">${esc(t.legalLink)}</a><a lang="de" hreflang="de" href="../de/impressum.html">Deutsch: Impressum & Datenschutz</a></p>
 </div>
 </footer>
 <script src="../site.js" defer></script>
@@ -117,12 +119,12 @@ rmSync('dist', { recursive: true, force: true });
 for (const d of ['en', 'tr', 'de']) mkdirSync(`dist/${d}`, { recursive: true });
 for (const t of Object.values(langs)) for (const key of Object.keys(t.pages)) writeFileSync(`dist/${t.code}/${t.pages[key]}`, page(t, key, pages[key](t)));
 // The former EFT page is now the home page; keep its old address working.
-for (const l of ['en', 'tr']) writeFileSync(`dist/${l}/eft.html`, `<!DOCTYPE html><html lang="${l}"><meta charset="utf-8"><title>${c.siteName}</title><meta http-equiv="refresh" content="0; url=index.html#eft"><a href="index.html#eft">${c.siteName}</a></html>`);
+for (const l of ['en', 'tr']) writeFileSync(`dist/${l}/eft.html`, `<!DOCTYPE html><html lang="${l}"><meta charset="utf-8"><title>${esc(c.siteName)}</title><meta http-equiv="refresh" content="0; url=index.html#eft"><a href="index.html#eft">${esc(c.siteName)}</a></html>`);
 writeFileSync('dist/de/impressum.html', `${head('de', `Impressum & Datenschutz | ${c.siteName}`, 'Impressum und Datenschutzerklärung.', '../')}
-<body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${logo}<span>${c.siteName}</span></a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
+<body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${brand('EFT mit Güler Hirsch')}</a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
 writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
 <body class="choose"><script>location.replace((navigator.language||'').toLowerCase().startsWith('tr')?'tr/index.html':'en/index.html')</script>
-<main>${logo}<h1>${c.siteName}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
+<main>${logo}<h1>${esc(c.siteName)}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
 writeFileSync('dist/favicon.svg', logo.replace('<svg class="logo"', '<svg xmlns="http://www.w3.org/2000/svg"').replace('var(--apricot)', '#e0a08c').replace('currentColor', '#3b2733'));
 for (const f of ['style.css', 'site.js']) copyFileSync(`src/${f}`, `dist/${f}`);
 cpSync('src/images', 'dist/images', { recursive: true });

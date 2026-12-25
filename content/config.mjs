@@ -1,7 +1,7 @@
 // Everything that is still missing goes here. Empty values show up on the
 // site as highlighted placeholders, so nothing is forgotten before launch.
 export default {
-  siteName: 'TapAndGround',
+  siteName: 'Tap & Ground',
   siteUrl: 'https://cyberhirsch.github.io/TapAndGround', // change when there is a domain
 
   // Legally required in the Impressum

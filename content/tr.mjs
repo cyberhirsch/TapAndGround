@@ -1,11 +1,11 @@
 export default {
-  code: 'tr', other: 'en', otherLabel: 'English', skip: 'İçeriğe geç',
+  code: 'tr', tagline: 'Güler Hirsch ile EFT', other: 'en', otherLabel: 'English', skip: 'İçeriğe geç',
   pages: { home: 'index.html', about: 'hakkimda.html', services: 'hizmetler.html', blog: 'blog.html', post: 'bir-aninin-yeniden-yazilisi.html', contact: 'iletisim.html', legal: 'yasal.html' },
   nav: { about: 'Hakkımda', services: 'Hizmetler', blog: 'Blog', contact: 'İletişim' },
   legalLink: 'Impressum ve Gizlilik Politikası',
   meta: {
     home: ['Çevrimiçi EFT seansları', 'Stres yönetimi ve öz düzenleme için Zoom üzerinden birebir EFT seansları ve aylık ücretsiz grup seansları.'],
-    about: ['Hakkımda', 'Seramik ve akademiden EFT’ye: TapAndGround’un hikâyesi.'],
+    about: ['Hakkımda', 'Seramik ve akademiden EFT’ye: Tap & Ground’un hikâyesi.'],
     services: ['Hizmetler ve ücretler', 'Ücretsiz ilk danışma görüşmesi, 60 dakikalık bireysel EFT seansları, 3 seans paketi ve aylık ücretsiz çevrimiçi seanslar.'],
     blog: ['Blog', 'EFT, anılar ve öz düzenleme üzerine kişisel yazılar.'],
     post: ['Bir Anının Yeniden Yazılışı', 'Çocukluk yazlarından bir akşam üzerine yapılan EFT çalışması, utancı nasıl gurura dönüştürdü?'],

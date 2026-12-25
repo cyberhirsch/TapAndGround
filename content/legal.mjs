@@ -1,6 +1,6 @@
 // Impressum and privacy policy. `c` is content/config.mjs, `ph(value, label)`
 // prints the value or a highlighted placeholder.
-const addr = (c, ph, name, country) => `<address>${ph(c.ownerName, name)}<br>${c.siteName}<br>${c.street}<br>${c.city}<br>${country}</address>`;
+const addr = (c, ph, name, country) => `<address>${ph(c.ownerName, name)}<br>${c.siteName.replace('&', '&amp;')}<br>${c.street}<br>${c.city}<br>${country}</address>`;
 
 export default {
   de: (c, ph) => ({

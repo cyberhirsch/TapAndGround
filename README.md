@@ -1,4 +1,4 @@
-# TapAndGround website
+# Tap & Ground website
 
 Static website in English and Turkish, with the Impressum and privacy policy also in German. No dependencies apart from Node.
 

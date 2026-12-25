@@ -1,11 +1,11 @@
 export default {
-  code: 'en', other: 'tr', otherLabel: 'Türkçe', skip: 'Skip to content',
+  code: 'en', tagline: 'EFT with Güler Hirsch', other: 'tr', otherLabel: 'Türkçe', skip: 'Skip to content',
   pages: { home: 'index.html', about: 'about.html', services: 'services.html', blog: 'blog.html', post: 'rewriting-a-memory.html', contact: 'contact.html', legal: 'legal.html' },
   nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
   meta: {
     home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom and free monthly group sessions for stress management and self-regulation.'],
-    about: ['About me', 'From ceramics and academia to EFT: the story behind TapAndGround.'],
+    about: ['About me', 'From ceramics and academia to EFT: the story behind Tap & Ground.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
     post: ['Rewriting a Memory', 'How tapping on an evening from a childhood summer turned shame into pride.'],
