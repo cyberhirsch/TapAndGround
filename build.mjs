@@ -12,9 +12,9 @@ const ph = (v, label) => v ? esc(v) : (todos.add(label), `<mark class="todo">[${
 const paras = list => list.map(p => p.startsWith('> ') ? `<blockquote><p>${esc(p.slice(2))}</p></blockquote>` : `<p>${esc(p)}</p>`).join('\n');
 
 /* ---------- drawings ---------- */
-const logo = `<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="11" r="5.5" fill="var(--apricot)"/><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 20h34"/><path d="M12.5 24.5a7.5 6 0 0 0 15 0"/><path d="M6.5 24.5a13.5 11.5 0 0 0 27 0"/></g></svg>`;
+// Outlined artwork, so the lettering looks the same on every device.
+const logo = prefix => `<img class="logo" src="${prefix}images/logo.svg" width="447" height="102" alt="${esc(c.siteName)}, ${esc(c.ownerName)}">`;
 
-const brand = tagline => `${logo}<span class="name">${esc(c.siteName)}<small>${esc(tagline)}</small></span>`;
 
 const dots = [[52, 372], [298, 160], [396, 196], [278, 228], [320, 257], [320, 303], [280, 402], [438, 536], [320, 72]];
 const figure = t => `<svg class="figure" viewBox="0 0 560 620" role="img" aria-label="${esc(t.points.alt)}">
@@ -55,7 +55,7 @@ function page(t, key, main) {
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html">${brand(t.tagline)}</a>
+<a class="brand" href="index.html">${logo('../')}</a>
 <nav>${Object.entries(t.nav).map(([k, v]) => `<a href="${t.pages[k]}"${k === current ? ' aria-current="page"' : ''}>${esc(v)}</a>`).join('')}</nav>
 <a class="lang" lang="${o.code}" hreflang="${o.code}" href="../${o.code}/${o.pages[key]}">${t.otherLabel}</a>
 </div></header>
@@ -121,11 +121,11 @@ for (const t of Object.values(langs)) for (const key of Object.keys(t.pages)) wr
 // The former EFT page is now the home page; keep its old address working.
 for (const l of ['en', 'tr']) writeFileSync(`dist/${l}/eft.html`, `<!DOCTYPE html><html lang="${l}"><meta charset="utf-8"><title>${esc(c.siteName)}</title><meta http-equiv="refresh" content="0; url=index.html#eft"><a href="index.html#eft">${esc(c.siteName)}</a></html>`);
 writeFileSync('dist/de/impressum.html', `${head('de', `Impressum & Datenschutz | ${c.siteName}`, 'Impressum und Datenschutzerklärung.', '../')}
-<body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${brand('EFT mit Güler Hirsch')}</a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
+<body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${logo('../')}</a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
 writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
 <body class="choose"><script>location.replace((navigator.language||'').toLowerCase().startsWith('tr')?'tr/index.html':'en/index.html')</script>
-<main>${logo}<h1>${esc(c.siteName)}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
-writeFileSync('dist/favicon.svg', logo.replace('<svg class="logo"', '<svg xmlns="http://www.w3.org/2000/svg"').replace('var(--apricot)', '#e0a08c').replace('currentColor', '#3b2733'));
+<main><h1>${logo('')}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
+copyFileSync('src/favicon.svg', 'dist/favicon.svg');
 for (const f of ['style.css', 'site.js', 'next-session.js']) copyFileSync(`src/${f}`, `dist/${f}`);
 cpSync('src/images', 'dist/images', { recursive: true });
 console.log(`Built dist/. Placeholders still on the site (in all languages):\n${[...todos].map(x => ' - ' + x).join('\n') || ' nothing'}`);

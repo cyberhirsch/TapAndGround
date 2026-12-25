@@ -1,5 +1,5 @@
 export default {
-  code: 'en', tagline: 'EFT with Güler Hirsch', other: 'tr', otherLabel: 'Türkçe', skip: 'Skip to content',
+  code: 'en', other: 'tr', otherLabel: 'Türkçe', skip: 'Skip to content',
   pages: { home: 'index.html', about: 'about.html', services: 'services.html', blog: 'blog.html', post: 'rewriting-a-memory.html', contact: 'contact.html', legal: 'legal.html' },
   nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
