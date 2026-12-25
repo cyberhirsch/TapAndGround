@@ -4,7 +4,7 @@ export default {
   nav: { about: 'Hakkımda', services: 'Hizmetler', blog: 'Blog', contact: 'İletişim' },
   legalLink: 'Impressum ve Gizlilik Politikası',
   meta: {
-    home: ['Çevrimiçi EFT seansları', 'Stres yönetimi ve öz düzenleme için Zoom üzerinden birebir EFT seansları ve aylık ücretsiz grup seansları.'],
+    home: ['Çevrimiçi EFT seansları', 'Stres yönetimi ve öz düzenleme için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları ve aylık ücretsiz grup seansları.'],
     about: ['Hakkımda', 'Seramik ve akademiden EFT’ye: Tap & Ground’un hikâyesi.'],
     services: ['Hizmetler ve ücretler', 'Ücretsiz ilk danışma görüşmesi, 60 dakikalık bireysel EFT seansları, 3 seans paketi ve aylık ücretsiz çevrimiçi seanslar.'],
     blog: ['Blog', 'EFT, anılar ve öz düzenleme üzerine kişisel yazılar.'],
@@ -12,7 +12,7 @@ export default {
     contact: ['İletişim', 'Soru sorun veya ücretsiz bir tanışma görüşmesi isteyin.'],
     legal: ['Impressum ve Gizlilik Politikası', 'Yasal bilgiler ve gizlilik politikası.'],
   },
-  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'Zoom üzerinden birebir EFT seansları ve ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
+  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'İş hayatında baskı altında olanlar veya yeni bir ülkede sıfırdan başlayanlar için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları. Ayrıca ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
   what: { title: 'EFT Nedir?', body: [
     'Kısaca “EFT” olarak adlandırılan Duygusal Özgürleşme Tekniği (Emotional Freedom Technique), 1990’larda Gary Craig tarafından geliştirildi. EFT, zorlayıcı duyguları, tekrar eden davranış ve düşünce kalıplarını fark etmenize ve onlarla yeni yollarla başa çıkmanıza destek olabilecek bir araçtır.',
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
@@ -29,7 +29,8 @@ export default {
   disclaimer: ['Yasal Uyarı', 'EFT (Duygusal Özgürleşme Teknikleri) uygulaması yalnızca kişisel gelişim, stres yönetimi ve öz-düzenleme amaçlarına hizmet eder. Bir psikoterapi veya tıbbi tedavi yöntemi değildir ve doktor, psikoterapist ya da lisanslı bir Heilpraktiker ziyaretinin yerini tutmaz. Fiziksel veya ruhsal hastalıkların teşhisini veya tedavisini yapmamakta ve herhangi bir iyileşme vaadinde bulunmamaktayım.'],
   services: { title: 'Hizmetler', body: [
     'Zoom video üzerinden birebir seanslar sunuyorum. Her oturum genellikle 60 dakika sürüyor, ancak aceleye gelmemek için 75 dakikayı ayırmanızı öneririm. Birlikte geçirdiğimiz süre boyunca, öz düzenleme amacıyla bunu günlük yaşamınıza kolayca entegre edebilmeniz için EFT’yi günlük hayatınızda nasıl kullanabileceğinizi göstereceğim.',
-    'Yeni alışkanlıklar oluşturmak ve daha derin tıkanıklıkları ortadan kaldırmak zaman aldığından, EFT tek seferlik bir randevu yerine birden fazla seansta devam eden bir süreç olarak en iyi sonucu verir.'],
+    'Yeni alışkanlıklar oluşturmak ve daha derin tıkanıklıkları ortadan kaldırmak zaman aldığından, EFT tek seferlik bir randevu yerine birden fazla seansta devam eden bir süreç olarak en iyi sonucu verir.',
+    'Seansları Türkçe ve İngilizce olarak sunuyorum.'],
     offers: [
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
       { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 euro', cta: 'Seans için yazın' },

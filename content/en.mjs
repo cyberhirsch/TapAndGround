@@ -4,7 +4,7 @@ export default {
   nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
   meta: {
-    home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom and free monthly group sessions for stress management and self-regulation.'],
+    home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom in Turkish and English, and free monthly group sessions for stress management and self-regulation.'],
     about: ['About me', 'From ceramics and academia to EFT: the story behind Tap & Ground.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
@@ -12,7 +12,7 @@ export default {
     contact: ['Contact', 'Ask a question or request a free, no-pressure intro call.'],
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
-  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT tapping sessions via Zoom, and a free online group session every month.', cta: 'Request a free intro call' },
+  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT sessions via Zoom, in Turkish and English, for people under pressure at work or starting over in a new country. Plus a free online group session every month.', cta: 'Request a free intro call' },
   what: { title: 'What is EFT?', body: [
     'The Emotional Freedom Technique, briefly referred to as “EFT,” was developed in the 1990s by Gary Craig. EFT is a tool that can help you notice challenging emotions and recurring behavior and thought patterns, and cope with them in new ways.',
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',
@@ -29,7 +29,8 @@ export default {
   disclaimer: ['Disclaimer', 'The use of EFT (Emotional Freedom Technique) serves exclusively for personal development, stress management, and self-regulation. It is not psychotherapy or medical treatment and cannot replace a visit to a doctor, psychotherapist, or licensed Heilpraktiker. I do not diagnose or treat physical or mental illnesses, nor do I make any promises of healing.'],
   services: { title: 'Services', body: [
     'I offer one-on-one sessions via Zoom video. Each session typically takes 60 minutes, though I recommend setting aside 75 minutes so we never feel rushed. During our time together, I will teach you different ways to tap so that you can easily integrate it into your daily life for self-regulation.',
-    'Because building new habits and releasing deeper blockages takes time, EFT works best as an ongoing process over multiple sessions rather than a one-off appointment.'],
+    'Because building new habits and releasing deeper blockages takes time, EFT works best as an ongoing process over multiple sessions rather than a one-off appointment.',
+    'I offer sessions in Turkish and English.'],
     offers: [
       { topic: 'intro', name: 'Initial Consultation Call', detail: '', price: 'Free', cta: 'Request a call' },
       { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 euro', cta: 'Ask about a session' },
