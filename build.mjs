@@ -76,7 +76,7 @@ ${main}
 <p class="legal-link"><span>© ${esc(c.siteName)}</span><a href="${t.pages.legal}">${esc(t.legalLink)}</a><a lang="de" hreflang="de" href="../de/impressum.html">Deutsch: Impressum & Datenschutz</a></p>
 </div>
 </footer>
-<script src="../site.js" defer></script>
+<script src="../site.js" defer></script>${key === 'services' ? '\n<script src="../next-session.js" defer></script>' : ''}
 </body>
 </html>`;
 }
@@ -93,7 +93,7 @@ ${invite(t)}`,
 <div class="prose"><h1>${esc(t.about.title)}</h1>${paras(t.about.intro)}<h2>${esc(t.about.storyTitle)}</h2>${paras(t.about.story)}</div></div>${invite(t)}`,
   services: t => `<div class="wrap services"><div class="lead"><h1>${esc(t.services.title)}</h1><div>${paras(t.services.body)}</div></div>
 <ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>
-<section class="group"><div class="wrap"><h2>${esc(t.services.group.title)}</h2><div><p>${esc(t.services.group.text)}</p><a class="button" href="${t.pages.contact}?topic=group">${esc(t.services.group.cta)}</a></div></div></section>`,
+<section class="group"><div class="wrap"><h2>${esc(t.services.group.title)}</h2><div><p>${esc(t.services.group.text)}</p><p class="when"><strong>${esc(t.services.group.when)}</strong><span data-next-session hidden><br>${esc(t.services.group.next)} <time></time></span></p><a class="button" href="${t.pages.contact}?topic=group">${esc(t.services.group.cta)}</a></div></div></section>`,
   blog: t => `<div class="wrap bloglist"><h1>${esc(t.blog.title)}</h1><article><h2><a href="${t.pages.post}">${esc(t.post.title)}</a></h2><p>${esc(t.post.body[0])}</p><a class="more" href="${t.pages.post}">${esc(t.blog.read)}</a></article></div>`,
   post: t => `<article class="wrap prose post"><p><a class="more" href="${t.pages.blog}">${esc(t.blog.back)}</a></p><h1>${esc(t.post.title)}</h1>${paras(t.post.body)}</article>${invite(t)}`,
   contact: t => { const k = t.contact; return `<div class="wrap contact"><div><h1>${esc(k.title)}</h1><p class="big">${esc(k.text)}</p>${c.email ? `<p>${esc(k.direct)}<br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>` : ''}</div>
@@ -126,6 +126,6 @@ writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
 <body class="choose"><script>location.replace((navigator.language||'').toLowerCase().startsWith('tr')?'tr/index.html':'en/index.html')</script>
 <main>${logo}<h1>${esc(c.siteName)}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
 writeFileSync('dist/favicon.svg', logo.replace('<svg class="logo"', '<svg xmlns="http://www.w3.org/2000/svg"').replace('var(--apricot)', '#e0a08c').replace('currentColor', '#3b2733'));
-for (const f of ['style.css', 'site.js']) copyFileSync(`src/${f}`, `dist/${f}`);
+for (const f of ['style.css', 'site.js', 'next-session.js']) copyFileSync(`src/${f}`, `dist/${f}`);
 cpSync('src/images', 'dist/images', { recursive: true });
 console.log(`Built dist/. Placeholders still on the site (in all languages):\n${[...todos].map(x => ' - ' + x).join('\n') || ' nothing'}`);

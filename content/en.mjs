@@ -4,7 +4,7 @@ export default {
   nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
   meta: {
-    home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom in Turkish and English, and free monthly group sessions for stress management and self-regulation.'],
+    home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom in Turkish and English, and free monthly group sessions in Turkish, for stress management and self-regulation.'],
     about: ['About me', 'From ceramics and academia to EFT: the story behind Tap & Ground.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
@@ -12,7 +12,7 @@ export default {
     contact: ['Contact', 'Ask a question or request a free, no-pressure intro call.'],
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
-  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT sessions via Zoom, in Turkish and English, for people under pressure at work or starting over in a new country. Plus a free online group session every month.', cta: 'Request a free intro call' },
+  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT sessions via Zoom, in Turkish and English, for people under pressure at work or starting over in a new country. Plus a free online group session in Turkish every month.', cta: 'Request a free intro call' },
   what: { title: 'What is EFT?', body: [
     'The Emotional Freedom Technique, briefly referred to as “EFT,” was developed in the 1990s by Gary Craig. EFT is a tool that can help you notice challenging emotions and recurring behavior and thought patterns, and cope with them in new ways.',
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',
@@ -35,7 +35,7 @@ export default {
       { topic: 'intro', name: 'Initial Consultation Call', detail: '', price: 'Free', cta: 'Request a call' },
       { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 euro', cta: 'Ask about a session' },
       { topic: 'package', name: '3 Session Package', detail: '3 × 60 minute EFT sessions', price: '120 euro', cta: 'Ask about the package' }],
-    group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll release tension and reset your nervous system.', cta: 'Ask about the next date' } },
+    group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll release tension and reset your nervous system.', when: 'First Wednesday of every month at 19:00 (Berlin time), in Turkish', next: 'Next session:', cta: 'Ask to join' } },
   about: { title: 'About Me', storyTitle: 'My Story of Discovering EFT', intro: [
     'For many years, my world revolved around art and academia. After my undergraduate degree, I worked as a research assistant for about ten years while pursuing my master’s and Proficiency in Art (Sanatta Yeterlik) studies in Ceramics at Dokuz Eylül University in İzmir.',
     'In 2022, I moved to Germany and, after a while, opened my own ceramics studio here. When relocating to another city in 2026 required me to temporarily close my studio, I found myself at an unexpected crossroads. Rather than rushing to set up a new studio right away, I decided to pursue formal training in a field I had already been practicing in my own life for years: Emotional Freedom Technique (EFT).'],
@@ -59,6 +59,6 @@ export default {
     'But the good news is this: just like everything else that’s learned, this can be changed too. Our nervous system and mind don’t have to stay trapped in those old memories. When we look back at the past with today’s awareness, we can realize that what we thought was a “flaw” back then was actually our greatest strength.',
     'Now I want to ask you: is there a moment in your life when you carried shame or guilt for years simply because you protected your boundary or stood up for your right? If you looked back at your past self today, what words would you offer to validate her?'] },
   newsletter: { title: 'Sign Up to My Newsletter', text: 'Sign up today and be the first to receive exclusive offers, updates and much more directly to your inbox.', email: 'Email', cta: 'Subscribe', note: 'You can unsubscribe at any time. Details are in the', noteLink: 'privacy policy', off: 'The newsletter isn’t connected yet, so this address was not saved.' },
-  contact: { direct: 'You can also write to me directly:', ctaMail: 'Open in your email app', title: 'Contact', text: 'Tell me briefly what brings you here, and I’ll get back to you by email.', name: 'Name', email: 'Email', topic: 'What is this about?', topics: { intro: 'Free intro call', single: 'Individual session', package: '3 session package', group: 'Monthly free group session', other: 'Something else' }, message: 'Message', health: 'Please keep it general and leave out medical details. We can talk about anything sensitive on a call.', cta: 'Send enquiry', note: 'I use your details only to answer you. More in the', noteLink: 'privacy policy',
+  contact: { direct: 'You can also write to me directly:', ctaMail: 'Open in your email app', title: 'Contact', text: 'Tell me briefly what brings you here, and I’ll get back to you by email.', name: 'Name', email: 'Email', topic: 'What is this about?', topics: { intro: 'Free intro call', single: 'Individual session', package: '3 session package', group: 'Monthly free group session (in Turkish)', other: 'Something else' }, message: 'Message', health: 'Please keep it general and leave out medical details. We can talk about anything sensitive on a call.', cta: 'Send enquiry', note: 'I use your details only to answer you. More in the', noteLink: 'privacy policy',
     off: 'The form isn’t connected yet, so your message was not sent.', mail: 'Your email app should now open with the message. Press send there to finish.', sent: 'Thank you, your message has been sent.', fail: 'Your message could not be sent. Please try again in a moment.' },
 };

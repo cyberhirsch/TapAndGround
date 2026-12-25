@@ -12,7 +12,7 @@ export default {
     contact: ['İletişim', 'Soru sorun veya ücretsiz bir tanışma görüşmesi isteyin.'],
     legal: ['Impressum ve Gizlilik Politikası', 'Yasal bilgiler ve gizlilik politikası.'],
   },
-  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'İş hayatında baskı altında olanlar veya yeni bir ülkede sıfırdan başlayanlar için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları. Ayrıca ayda bir kez ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
+  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'İş hayatında baskı altında olanlar veya yeni bir ülkede sıfırdan başlayanlar için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları. Ayrıca her ayın ilk çarşambası Türkçe, ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
   what: { title: 'EFT Nedir?', body: [
     'Kısaca “EFT” olarak adlandırılan Duygusal Özgürleşme Tekniği (Emotional Freedom Technique), 1990’larda Gary Craig tarafından geliştirildi. EFT, zorlayıcı duyguları, tekrar eden davranış ve düşünce kalıplarını fark etmenize ve onlarla yeni yollarla başa çıkmanıza destek olabilecek bir araçtır.',
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
@@ -35,7 +35,7 @@ export default {
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
       { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 euro', cta: 'Seans için yazın' },
       { topic: 'package', name: '3 Seans Paketi', detail: '3 × 60 dakikalık EFT seansı', price: '120 euro', cta: 'Paket için yazın' }],
-    group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıp EFT yoluyla gerginliği serbest bırakacağız ve sinir sisteminizi sıfırlayacağız.', cta: 'Sonraki tarihi sorun' } },
+    group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıp EFT yoluyla gerginliği serbest bırakacağız ve sinir sisteminizi sıfırlayacağız.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
   about: { title: 'Hakkımda', storyTitle: 'EFT ile Tanışma Hikâyem', intro: [
     'Uzun yıllar boyunca dünyam sanat ve akademi etrafında kuruldu. Lisansımın ardından, İzmir’deki Dokuz Eylül Üniversitesi’nde Seramik alanında Yüksek Lisans ve Sanatta Yeterlik çalışmalarımı sürdürürken yaklaşık on yıl araştırma görevlisi olarak çalıştım.',
     '2022’de Almanya’ya taşındım ve bir süre sonra burada kendi seramik atölyemi açtım. 2026’da başka bir kente taşınmam atölyemi geçici olarak kapatmamı gerektirince, kendimi beklenmedik bir yol ayrımında buldum. Hemen yeni bir atölye kurmaya acele etmek yerine, yıllardır kendi hayatımda bizzat uyguladığım bir alanda resmi eğitim almaya karar verdim: Duygusal Özgürleşme Tekniği (EFT).'],
