@@ -36,7 +36,7 @@ const head = (lang, title, desc, prefix, alt = '') => `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#eadde4">
+<meta name="theme-color" content="#efe1d3">
 <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${prefix}style.css">
 ${alt}</head>`;
