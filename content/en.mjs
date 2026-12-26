@@ -18,11 +18,6 @@ export default {
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',
     'EFT does not eliminate life’s challenges overnight. However, it offers an opportunity to pause in stressful moments and turn inward. It creates a safe space for you to gather your thoughts, reconnect with yourself, and move forward with conscious steps toward who you want to be.'] },
   points: { title: 'The tapping points', alt: 'Line drawing of a head, upper body and hand with nine numbered tapping points', list: ['Side of the hand', 'Eyebrow', 'Side of the eye', 'Under the eye', 'Under the nose', 'Chin', 'Collarbone', 'Under the arm', 'Top of the head'] },
-  hello: {
-    title: 'Hello, I’m Güler',
-    body: ['I am a ceramic artist and performance coach, and I work with EFT. From my years in academia and in my own artistic work, I know how draining stress, perfectionism and self-doubt can be.', 'EFT is the simple, practical method I use myself to manage everyday stress. I would like to share it with you, so you can return to your work with a clearer head.'],
-    link: 'More about me',
-  },
   help: { title: 'How can I help you?', body: [
     'As someone who has personally experienced the challenges of academic research, artistic creation, and starting from scratch in a new country, I know very well how draining chronic stress, perfectionism, and self-doubt can be.',
     'Today, as a Performance Coach working with EFT, I can support you in your artistic and academic work, especially in periods of intense pressure and change, in these areas:'],

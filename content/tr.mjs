@@ -18,11 +18,6 @@ export default {
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
     'EFT, hayatın zorluklarını bir gecede ortadan kaldırmaz. Ancak stresli anlarda durup kendinize dönmeniz için bir fırsat sunar. Zihninizi toparlamanız, kendinizle yeniden temas kurmanız ve olmak istediğiniz kişiye doğru bilinçli adımlarla ilerlemeniz için güvenli bir alan yaratır.'] },
   points: { title: 'Vuruş noktaları', alt: 'Dokuz numaralı vuruş noktasını gösteren baş, üst beden ve el çizimi', list: ['Elin yan tarafı', 'Kaş başlangıcı', 'Göz kenarı', 'Göz altı', 'Burun altı', 'Çene', 'Köprücük kemiği', 'Kol altı', 'Başın tepesi'] },
-  hello: {
-    title: 'Merhaba, ben Güler',
-    body: ['Seramik sanatçısı ve performans koçuyum; EFT ile çalışıyorum. Akademide geçirdiğim yıllardan ve kendi sanatsal üretimimden, stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olabildiğini biliyorum.', 'EFT, günlük stresi yönetmek için bizzat kullandığım sade ve pratik bir yöntem. İşinize daha berrak bir zihinle dönebilmeniz için bu pratiği sizinle de paylaşmak istiyorum.'],
-    link: 'Hakkımda daha fazlası',
-  },
   help: { title: 'Size nasıl yardımcı olabilirim?', body: [
     'Akademik araştırmaların, sanatsal üretimin ve yeni bir ülkede sıfırdan başlamanın getirdiği zorlukları bizzat deneyimlemiş biri olarak; kronik stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olduğunu çok iyi biliyorum.',
     'Bugün EFT ile çalışan bir Performans Koçu olarak; sanatsal ve akademik çalışmalarınızda, özellikle yoğun baskı ve değişim dönemlerinde, size şu alanlarda destek olabilirim:'],
