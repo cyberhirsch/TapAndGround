@@ -21,7 +21,7 @@ export default {
   hello: {
     title: 'Merhaba, ben Güler',
     body: ['Seramik sanatçısı ve performans koçuyum; EFT ile çalışıyorum. Akademide geçirdiğim yıllardan ve kendi sanatsal üretimimden, stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olabildiğini biliyorum.', 'EFT, günlük stresi yönetmek için bizzat kullandığım sade ve pratik bir yöntem. İşinize daha berrak bir zihinle dönebilmeniz için bu pratiği sizinle de paylaşmak istiyorum.'],
-    link: 'Hakkımda daha fazlası', alt: 'Güler Hirsch seramik atölyesinde gülümsüyor, masada üç vazosu duruyor',
+    link: 'Hakkımda daha fazlası',
   },
   help: { title: 'Size nasıl yardımcı olabilirim?', body: [
     'Akademik araştırmaların, sanatsal üretimin ve yeni bir ülkede sıfırdan başlamanın getirdiği zorlukları bizzat deneyimlemiş biri olarak; kronik stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olduğunu çok iyi biliyorum.',

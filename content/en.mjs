@@ -21,7 +21,7 @@ export default {
   hello: {
     title: 'Hello, I’m Güler',
     body: ['I am a ceramic artist and performance coach, and I work with EFT. From my years in academia and in my own artistic work, I know how draining stress, perfectionism and self-doubt can be.', 'EFT is the simple, practical method I use myself to manage everyday stress. I would like to share it with you, so you can return to your work with a clearer head.'],
-    link: 'More about me', alt: 'Güler Hirsch laughing in her ceramics studio, with three of her vases on the table',
+    link: 'More about me',
   },
   help: { title: 'How can I help you?', body: [
     'As someone who has personally experienced the challenges of academic research, artistic creation, and starting from scratch in a new country, I know very well how draining chronic stress, perfectionism, and self-doubt can be.',
