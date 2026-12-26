@@ -4,7 +4,7 @@ export default {
   nav: { about: 'Hakkımda', services: 'Hizmetler', blog: 'Blog', contact: 'İletişim' },
   legalLink: 'Impressum ve Gizlilik Politikası',
   meta: {
-    home: ['Çevrimiçi EFT seansları', 'Stres yönetimi ve öz düzenleme için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları ve aylık ücretsiz grup seansları.'],
+    home: ['Sanatçılar ve akademisyenler için EFT ile performans koçluğu', 'Sanatsal ve akademik performans için Zoom üzerinden Türkçe ve İngilizce birebir EFT ile koçluk ve aylık ücretsiz Türkçe grup seansları.'],
     about: ['Hakkımda', 'Seramik ve akademiden EFT’ye: Tap & Ground’un hikâyesi.'],
     services: ['Hizmetler ve ücretler', 'Ücretsiz ilk danışma görüşmesi, 60 dakikalık bireysel EFT seansları, 3 seans paketi ve aylık ücretsiz çevrimiçi seanslar.'],
     blog: ['Blog', 'EFT, anılar ve öz düzenleme üzerine kişisel yazılar.'],
@@ -12,15 +12,20 @@ export default {
     contact: ['İletişim', 'Soru sorun veya ücretsiz bir tanışma görüşmesi isteyin.'],
     legal: ['Impressum ve Gizlilik Politikası', 'Yasal bilgiler ve gizlilik politikası.'],
   },
-  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'İş hayatında baskı altında olanlar veya yeni bir ülkede sıfırdan başlayanlar için Zoom üzerinden Türkçe ve İngilizce birebir EFT seansları. Ayrıca her ayın ilk çarşambası Türkçe, ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
+  hero: { title: 'Bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol', text: 'Baskı altında çalışan sanatçılar ve akademisyenler için EFT ile performans koçluğu. Zoom üzerinden, birebir, Türkçe ve İngilizce. Ayrıca her ayın ilk çarşambası Türkçe, ücretsiz çevrimiçi grup seansı.', cta: 'Ücretsiz görüşme isteyin' },
   what: { title: 'EFT Nedir?', body: [
     'Kısaca “EFT” olarak adlandırılan Duygusal Özgürleşme Tekniği (Emotional Freedom Technique), 1990’larda Gary Craig tarafından geliştirildi. EFT, zorlayıcı duyguları, tekrar eden davranış ve düşünce kalıplarını fark etmenize ve onlarla yeni yollarla başa çıkmanıza destek olabilecek bir araçtır.',
     'Uygulama sırasında elinizdeki, yüzünüzdeki ve bedeninizin üst kısmındaki belirli noktalara parmak uçlarınızla hafif, ritmik vuruşlar yaparsınız. Bu yüzden “tapping” olarak da bilinir. Vuruşları yaparken üzerinde çalıştığınız duyguyu ya da konuyu sesli olarak dile getirirsiniz. Örneğin: “Bu kaygıyı hissetsem de kendimi kabul ediyorum.”',
     'EFT, hayatın zorluklarını bir gecede ortadan kaldırmaz. Ancak stresli anlarda durup kendinize dönmeniz için bir fırsat sunar. Zihninizi toparlamanız, kendinizle yeniden temas kurmanız ve olmak istediğiniz kişiye doğru bilinçli adımlarla ilerlemeniz için güvenli bir alan yaratır.'] },
   points: { title: 'Vuruş noktaları', alt: 'Dokuz numaralı vuruş noktasını gösteren baş, üst beden ve el çizimi', list: ['Elin yan tarafı', 'Kaş başlangıcı', 'Göz kenarı', 'Göz altı', 'Burun altı', 'Çene', 'Köprücük kemiği', 'Kol altı', 'Başın tepesi'] },
+  hello: {
+    title: 'Merhaba, ben Güler',
+    body: ['Seramik sanatçısı ve performans koçuyum; EFT ile çalışıyorum. Akademide geçirdiğim yıllardan ve kendi sanatsal üretimimden, stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olabildiğini biliyorum.', 'EFT, günlük stresi yönetmek için bizzat kullandığım sade ve pratik bir yöntem. İşinize daha berrak bir zihinle dönebilmeniz için bu pratiği sizinle de paylaşmak istiyorum.'],
+    link: 'Hakkımda daha fazlası', alt: 'Güler Hirsch seramik atölyesinde gülümsüyor, masada üç vazosu duruyor',
+  },
   help: { title: 'Size nasıl yardımcı olabilirim?', body: [
     'Akademik araştırmaların, sanatsal üretimin ve yeni bir ülkede sıfırdan başlamanın getirdiği zorlukları bizzat deneyimlemiş biri olarak; kronik stresin, mükemmeliyetçiliğin ve öz şüphenin ne kadar yıpratıcı olduğunu çok iyi biliyorum.',
-    'Bugün bir Performans Koçu ve Akredite Sertifikalı EFT Uygulayıcısı (Accredited Certified EFT Practitioner) olarak; büyük yaşam geçişlerini ve yoğun baskı dönemlerini yönetmeniz için size şu alanlarda destek olabilirim:'],
+    'Bugün EFT ile çalışan bir Performans Koçu olarak; sanatsal ve akademik çalışmalarınızda, özellikle yoğun baskı ve değişim dönemlerinde, size şu alanlarda destek olabilirim:'],
     areas: [
       ['Anlık stres düzenleme', 'Bunalmış hissettiğinizde ya da otomatik pilota geçtiğinizde tapping, bulunduğunuz her yerde yavaşlamanız ve sakinleşmeniz için pratik bir yol sunar.'],
       ['İnatçı kalıpları dönüştürme', 'Tepkisel davrandığınızı hissediyorsanız ya da mükemmeliyetçilikten ve size hizmet etmeyen alışkanlıklardan kurtulamıyorsanız, bunların arkasındaki temel düşünceleri birlikte keşfeder, yeni ve bilinçli tepkiler geliştiririz.'],
@@ -35,7 +40,7 @@ export default {
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
       { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 Euro', cta: 'Seans için yazın' },
       { topic: 'package', name: '3 Seans Paketi', detail: '3 × 60 dakikalık EFT seansı', price: '120 Euro', cta: 'Paket için yazın' }],
-    group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıp EFT yoluyla gerginliği serbest bırakacağız ve sinir sisteminizi sıfırlayacağız.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), çevrimiçi, Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
+    group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıyoruz. EFT eşliğinde birlikte duraklıyor, günü geride bırakıyor ve sakinleşmeye alan açıyoruz.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), çevrimiçi, Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
   about: { title: 'Hakkımda', storyTitle: 'EFT ile Tanışma Hikâyem', intro: [
     'Uzun yıllar boyunca dünyam sanat ve akademi etrafında kuruldu. Lisansımın ardından, İzmir’deki Dokuz Eylül Üniversitesi’nde Seramik alanında Yüksek Lisans ve Sanatta Yeterlik çalışmalarımı sürdürürken yaklaşık on yıl araştırma görevlisi olarak çalıştım.',
     '2022’de Almanya’ya taşındım ve bir süre sonra burada kendi seramik atölyemi açtım. 2026’da başka bir kente taşınmam atölyemi geçici olarak kapatmamı gerektirince, kendimi beklenmedik bir yol ayrımında buldum. Hemen yeni bir atölye kurmaya acele etmek yerine, yıllardır kendi hayatımda bizzat uyguladığım bir alanda resmi eğitim almaya karar verdim: Duygusal Özgürleşme Tekniği (EFT).'],
@@ -44,7 +49,7 @@ export default {
     'Meditasyon ve Hoʻoponopono ile birlikte EFT, bu bakış açısını değiştirmemde bana en çok yardımcı olan araçlardan biri haline geldi. Bu inançlar esnedikçe yaratıcı çalışmalarımda önümü tıkayan şeylerin çözüldüğünü gördüm; üretimim hızlandı, ilk kişisel sergimi gerçekleştirdim ve Türkiye’de kendi atölyemi kurmaya uzanan o adımları atacak cesareti buldum.',
     'Büyürken hep şu sözü duyardım: “İnsan yedisinde neyse yetmişinde de odur.” Kendi yolculuğumda bunun kaçınılmaz olmadığını gördüm. Nöroplastisite sayesinde düşünce ve davranış alışkanlıklarımızı değiştirebiliyor, beynimizde yeni yollar açabiliyoruz. Yani tıpkı kil gibi kendimizi yeniden yoğurup şekillendirmemiz mümkün.',
     'EFT benim için zihin ile beden arasında köprü kuran, günlük stresi yönetmek için bizzat kullandığım sade ve pratik bir yöntemdi. Daha o zamanlarda bile, “Bunu kullanmayı herkes bilmeli” diye düşünürdüm.',
-    'Bu içsel değişim ve yeni kente taşınmamla açılan alan, bana EFT International bünyesinde eğitim alma ve Akredite Sertifikalı EFT Uygulayıcısı (Accredited Certified EFT Practitioner) olma yolunu açtı. Bugün ister atölyeme döneyim, ister bu koçluk alanına odaklanayım, ister ikisini bir arada yürüteyim; niyetim çok net: Bu pratiği sizinle de paylaşmak.'] },
+    'Bu içsel değişim ve yeni kente taşınmamla açılan alan, bana EFT International bünyesinde eğitim alma ve “Accredited Certified EFT Practitioner” (Akredite Sertifikalı EFT Uygulayıcısı) sertifikasını edinme yolunu açtı. Bugün ister atölyeme döneyim, ister bu koçluk alanına odaklanayım, ister ikisini bir arada yürüteyim; niyetim çok net: Bu pratiği sizinle de paylaşmak.'] },
   blog: { title: 'Blog', read: 'Yazıyı okuyun', back: 'Tüm yazılar' },
   post: { title: 'Bir Anının Yeniden Yazılışı', body: [
     'Çocukluğum boyunca yazlarımızı annemle babamın büyüdüğü Trabzon’daki yaylada geçirirdik. Orada güzel bir gelenek vardır: Akşamları yaylanın gençleri, o saatlerde boş olan arka yayla evlerinden birinde toplanır; sohbet etmek, eğlenmek ve horon tepmek için bir araya gelirdi. Sanırım 14 yaşındaydım ve nihayet o gecelere katılabilecektim.',

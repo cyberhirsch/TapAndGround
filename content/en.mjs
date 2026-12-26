@@ -4,7 +4,7 @@ export default {
   nav: { about: 'About', services: 'Services', blog: 'Blog', contact: 'Contact' },
   legalLink: 'Impressum & Privacy Policy',
   meta: {
-    home: ['EFT tapping sessions online', 'One-on-one EFT tapping sessions via Zoom in Turkish and English, and free monthly group sessions in Turkish, for stress management and self-regulation.'],
+    home: ['Performance coaching with EFT for artists and academics', 'Online coaching with EFT tapping for artistic and academic performance, one-on-one via Zoom in Turkish and English, plus free monthly group sessions in Turkish.'],
     about: ['About me', 'From ceramics and academia to EFT: the story behind Tap & Ground.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
@@ -12,15 +12,20 @@ export default {
     contact: ['Contact', 'Ask a question or request a free, no-pressure intro call.'],
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
-  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'One-on-one EFT sessions via Zoom, in Turkish and English, for people under pressure at work or starting over in a new country. Plus a free online group session in Turkish every month.', cta: 'Request a free intro call' },
+  hero: { title: 'A practical way to slow down and calm down, wherever you are', text: 'Performance coaching with EFT for artists and academics under pressure. One-on-one via Zoom, in Turkish and English. Plus a free online group session in Turkish every month.', cta: 'Request a free intro call' },
   what: { title: 'What is EFT?', body: [
     'The Emotional Freedom Technique, briefly referred to as “EFT,” was developed in the 1990s by Gary Craig. EFT is a tool that can help you notice challenging emotions and recurring behavior and thought patterns, and cope with them in new ways.',
     'During the practice, you make light, rhythmic taps with your fingertips on specific points on your hand, face, and upper body. That is why it is also known as “tapping.” While tapping, you voice the emotion or topic you are working on. For example: “Even though I feel this anxiety, I accept myself.”',
     'EFT does not eliminate life’s challenges overnight. However, it offers an opportunity to pause in stressful moments and turn inward. It creates a safe space for you to gather your thoughts, reconnect with yourself, and move forward with conscious steps toward who you want to be.'] },
   points: { title: 'The tapping points', alt: 'Line drawing of a head, upper body and hand with nine numbered tapping points', list: ['Side of the hand', 'Eyebrow', 'Side of the eye', 'Under the eye', 'Under the nose', 'Chin', 'Collarbone', 'Under the arm', 'Top of the head'] },
+  hello: {
+    title: 'Hello, I’m Güler',
+    body: ['I am a ceramic artist and performance coach, and I work with EFT. From my years in academia and in my own artistic work, I know how draining stress, perfectionism and self-doubt can be.', 'EFT is the simple, practical method I use myself to manage everyday stress. I would like to share it with you, so you can return to your work with a clearer head.'],
+    link: 'More about me', alt: 'Güler Hirsch laughing in her ceramics studio, with three of her vases on the table',
+  },
   help: { title: 'How can I help you?', body: [
     'As someone who has personally experienced the challenges of academic research, artistic creation, and starting from scratch in a new country, I know very well how draining chronic stress, perfectionism, and self-doubt can be.',
-    'Today, as a Performance Coach and Accredited Certified EFT Practitioner, I can support you in managing major life transitions and periods of intense pressure in these areas:'],
+    'Today, as a Performance Coach working with EFT, I can support you in your artistic and academic work, especially in periods of intense pressure and change, in these areas:'],
     areas: [
       ['Real-time stress regulation', 'When you feel overwhelmed or slip onto autopilot, tapping offers a practical way to slow down and calm down wherever you are.'],
       ['Transforming stubborn patterns', 'If you feel you are reacting impulsively or cannot let go of perfectionism and habits that no longer serve you, we explore the core thoughts behind them together and develop new, conscious responses.'],
@@ -35,7 +40,7 @@ export default {
       { topic: 'intro', name: 'Initial Consultation Call', detail: '', price: 'Free', cta: 'Request a call' },
       { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 Euro', cta: 'Ask about a session' },
       { topic: 'package', name: '3 Session Package', detail: '3 × 60 minute EFT sessions', price: '120 Euro', cta: 'Ask about the package' }],
-    group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll release tension and reset your nervous system.', when: 'First Wednesday of every month at 19:00 (Berlin time), online, in Turkish', next: 'Next session:', cta: 'Ask to join' } },
+    group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll pause together, let go of the day and find some calm.', when: 'First Wednesday of every month at 19:00 (Berlin time), online, in Turkish', next: 'Next session:', cta: 'Ask to join' } },
   about: { title: 'About Me', storyTitle: 'My Story of Discovering EFT', intro: [
     'For many years, my world revolved around art and academia. After my undergraduate degree, I worked as a research assistant for about ten years while pursuing my master’s and Proficiency in Art (Sanatta Yeterlik) studies in Ceramics at Dokuz Eylül University in İzmir.',
     'In 2022, I moved to Germany and, after a while, opened my own ceramics studio here. When relocating to another city in 2026 required me to temporarily close my studio, I found myself at an unexpected crossroads. Rather than rushing to set up a new studio right away, I decided to pursue formal training in a field I had already been practicing in my own life for years: Emotional Freedom Technique (EFT).'],
@@ -44,7 +49,7 @@ export default {
     'Alongside meditation and Hoʻoponopono, EFT became one of the tools that helped me most in shifting that perspective. As those beliefs loosened, I saw what had been blocking my creative work dissolve: my output accelerated, I held my first solo exhibition, and I found the courage to take the steps that led to opening my own studio in Turkey.',
     'Growing up, I always heard the saying, “As the twig is bent, so grows the tree” (“İnsan yedisinde neyse yetmişinde de odur”). On my own journey, I saw that this is not inevitable. Thanks to neuroplasticity, we can change our habits of thought and behavior and open new pathways in the brain. In other words, just like clay, it is possible to wedge, shape, and reshape ourselves.',
     'For me, EFT was a simple, practical method that bridged mind and body, one I used personally to manage everyday stress. Even back then, I thought, “Everyone should know how to use this.”',
-    'This inner shift, together with the space opened by moving to a new city, led me to train with EFT International and become an Accredited Certified EFT Practitioner. Today, whether I return to my studio, focus on this coaching work, or carry both forward side by side, my intention is clear: to share this practice with you as well.'] },
+    'This inner shift, together with the space opened by moving to a new city, led me to train with EFT International, where I received the certificate “Accredited Certified EFT Practitioner.” Today, whether I return to my studio, focus on this coaching work, or carry both forward side by side, my intention is clear: to share this practice with you as well.'] },
   blog: { title: 'Blog', read: 'Read the post', back: 'All posts' },
   post: { title: 'Rewriting a Memory', body: [
     'Throughout my childhood, we spent our summers in the highland plateau (yayla) in Trabzon where my mom and dad grew up. There was a lovely tradition there: in the evenings, the young people of the plateau would gather in one of the empty back highland houses to chat, have fun, and dance horon. I think I was 14, and I was finally going to be able to join those nights.',
