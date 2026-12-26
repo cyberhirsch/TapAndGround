@@ -33,8 +33,8 @@ export default {
     'Seansları Türkçe ve İngilizce olarak hizmetinize sunuyorum.'],
     offers: [
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
-      { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 euro', cta: 'Seans için yazın' },
-      { topic: 'package', name: '3 Seans Paketi', detail: '3 × 60 dakikalık EFT seansı', price: '120 euro', cta: 'Paket için yazın' }],
+      { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 Euro', cta: 'Seans için yazın' },
+      { topic: 'package', name: '3 Seans Paketi', detail: '3 × 60 dakikalık EFT seansı', price: '120 Euro', cta: 'Paket için yazın' }],
     group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıp EFT yoluyla gerginliği serbest bırakacağız ve sinir sisteminizi sıfırlayacağız.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), çevrimiçi, Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
   about: { title: 'Hakkımda', storyTitle: 'EFT ile Tanışma Hikâyem', intro: [
     'Uzun yıllar boyunca dünyam sanat ve akademi etrafında kuruldu. Lisansımın ardından, İzmir’deki Dokuz Eylül Üniversitesi’nde Seramik alanında Yüksek Lisans ve Sanatta Yeterlik çalışmalarımı sürdürürken yaklaşık on yıl araştırma görevlisi olarak çalıştım.',

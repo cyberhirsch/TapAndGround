@@ -33,8 +33,8 @@ export default {
     'I offer sessions in Turkish and English.'],
     offers: [
       { topic: 'intro', name: 'Initial Consultation Call', detail: '', price: 'Free', cta: 'Request a call' },
-      { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 euro', cta: 'Ask about a session' },
-      { topic: 'package', name: '3 Session Package', detail: '3 × 60 minute EFT sessions', price: '120 euro', cta: 'Ask about the package' }],
+      { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 Euro', cta: 'Ask about a session' },
+      { topic: 'package', name: '3 Session Package', detail: '3 × 60 minute EFT sessions', price: '120 Euro', cta: 'Ask about the package' }],
     group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll release tension and reset your nervous system.', when: 'First Wednesday of every month at 19:00 (Berlin time), online, in Turkish', next: 'Next session:', cta: 'Ask to join' } },
   about: { title: 'About Me', storyTitle: 'My Story of Discovering EFT', intro: [
     'For many years, my world revolved around art and academia. After my undergraduate degree, I worked as a research assistant for about ten years while pursuing my master’s and Proficiency in Art (Sanatta Yeterlik) studies in Ceramics at Dokuz Eylül University in İzmir.',

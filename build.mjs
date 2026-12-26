@@ -89,7 +89,7 @@ const pages = {
 <section class="help"><div class="wrap"><div class="help-intro"><h2>${esc(t.help.title)}</h2>${paras(t.help.body)}</div>${eftLogo}
 <dl>${t.help.areas.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></div></section>
 ${invite(t)}`,
-  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"><figcaption><strong>${esc(c.ownerName)}</strong></figcaption></figure>
+  about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"></figure>
 <div class="prose"><h1>${esc(t.about.title)}</h1>${paras(t.about.intro)}<h2>${esc(t.about.storyTitle)}</h2>${paras(t.about.story)}</div></div>${invite(t)}`,
   services: t => `<div class="wrap services"><div class="lead"><h1>${esc(t.services.title)}</h1><div>${paras(t.services.body)}</div></div>
 <ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>

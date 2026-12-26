@@ -71,7 +71,6 @@ dt { font-size: 1.5rem; } dd { margin: 0; }
 .about h1, .legal h1 { margin-bottom: 1.8rem; } .about h2 { margin-top: 3rem; } .prose { max-width: 42rem; }
 .portrait { margin: 0; position: sticky; top: 2rem; }
 .portrait > img:first-child { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
-.portrait figcaption { margin: 1.1rem 0 1.6rem; } .portrait strong { font: 500 1.4rem/1.3 var(--display); }
 .eft-logo { display: block; width: 10.5rem; height: auto; }
 .help .wrap { position: relative; } .help .eft-logo { position: absolute; right: 0; top: 0; width: 17rem; }
 
