@@ -8,7 +8,7 @@ export default {
     about: ['About me', 'From ceramics and academia to EFT: the story behind Tap & Ground.'],
     services: ['Services and prices', 'Free initial consultation, individual 60-minute EFT sessions, a 3 session package and free monthly online tapping sessions.'],
     blog: ['Blog', 'Personal writing on EFT, memory and self-regulation.'],
-    post: ['Rewriting a Memory', 'How tapping on an evening from a childhood summer turned shame into pride.'],
+    post: ['Rewriting a Memory', 'How tapping on an evening from a teenage summer turned shame into pride.'],
     contact: ['Contact', 'Ask a question or request a free, no-pressure intro call.'],
     legal: ['Impressum & Privacy Policy', 'Legal notice and privacy policy.'],
   },
