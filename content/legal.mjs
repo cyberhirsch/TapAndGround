@@ -7,8 +7,8 @@ export default {
     title: 'Impressum & Datenschutzerklärung',
     impressum: ['Impressum', [
       ['Angaben gemäß § 5 DDG', addr(c, ph, 'Vollständiger Name', 'Deutschland')],
-      ['Kontakt', `<p>E-Mail: ${ph(c.email, 'E-Mail-Adresse')}<br>Telefon: ${ph(c.phone, 'Telefonnummer')}</p>`],
-      ['Umsatzsteuer', `<p>${ph(c.taxNote, 'USt-IdNr. oder Hinweis auf § 19 UStG, falls zutreffend')}</p>`],
+      ['Kontakt', `<p>E-Mail: ${ph(c.email, 'E-Mail-Adresse')}${c.phone ? `<br>Telefon: ${c.phone}` : ''}<br><a href="../en/contact.html">Kontaktformular (Englisch)</a></p>`],
+      ...(c.taxNote ? [['Umsatzsteuer', `<p>${ph(c.taxNote, 'USt-IdNr. oder Hinweis auf § 19 UStG, falls zutreffend')}</p>`]] : []),
       ['Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV', `<p>${ph(c.ownerName, 'Vollständiger Name')}, Anschrift wie oben</p>`],
       ['Hinweis', '<p>EFT (Emotional Freedom Technique) dient ausschließlich der persönlichen Entwicklung, dem Stressmanagement und der Selbstregulation. Es ist keine Psychotherapie oder medizinische Behandlung und ersetzt nicht den Besuch bei Ärztinnen und Ärzten, in der Psychotherapie oder in einer zugelassenen Heilpraktikerpraxis. Ich diagnostiziere und behandle keine körperlichen oder psychischen Erkrankungen und gebe keine Heilversprechen.</p>'],
     ]],
@@ -28,8 +28,8 @@ export default {
     title: 'Impressum & Privacy Policy',
     impressum: ['Impressum', [
       ['Information according to § 5 DDG', addr(c, ph, 'Your full name', 'Germany')],
-      ['Contact', `<p>Email: ${ph(c.email, 'your email')}<br>Phone: ${ph(c.phone, 'your phone number')}</p>`],
-      ['VAT', `<p>${ph(c.taxNote, 'VAT ID or § 19 UStG small-business note, if applicable')}</p>`],
+      ['Contact', `<p>Email: ${ph(c.email, 'your email')}${c.phone ? `<br>Phone: ${c.phone}` : ''}<br><a href="contact.html">Contact form</a></p>`],
+      ...(c.taxNote ? [['VAT', `<p>${ph(c.taxNote, 'VAT ID or § 19 UStG small-business note, if applicable')}</p>`]] : []),
       ['Responsible for content according to § 18 (2) MStV', `<p>${ph(c.ownerName, 'Your full name')}, address as above</p>`],
     ]],
     privacy: ['Privacy Policy', [
@@ -48,8 +48,8 @@ export default {
     title: 'Impressum ve Gizlilik Politikası',
     impressum: ['Impressum (Yasal Bilgiler)', [
       ['Almanya Dijital Hizmetler Yasası (DDG) § 5 uyarınca bilgiler', addr(c, ph, 'Adınız ve soyadınız', 'Almanya')],
-      ['İletişim', `<p>E-posta: ${ph(c.email, 'e-posta adresiniz')}<br>Telefon: ${ph(c.phone, 'telefon numaranız')}</p>`],
-      ['KDV', `<p>${ph(c.taxNote, 'KDV numarası veya geçerliyse § 19 UStG notu')}</p>`],
+      ['İletişim', `<p>E-posta: ${ph(c.email, 'e-posta adresiniz')}${c.phone ? `<br>Telefon: ${c.phone}` : ''}<br><a href="iletisim.html">İletişim formu</a></p>`],
+      ...(c.taxNote ? [['KDV', `<p>${ph(c.taxNote, 'KDV numarası veya geçerliyse § 19 UStG notu')}</p>`]] : []),
       ['MStV § 18 (2) uyarınca içerikten sorumlu kişi', `<p>${ph(c.ownerName, 'Adınız ve soyadınız')}, adres yukarıdaki gibidir</p>`],
     ]],
     privacy: ['Gizlilik Politikası', [

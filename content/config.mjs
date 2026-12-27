@@ -7,11 +7,11 @@ export default {
   // Legally required in the Impressum
   ownerName: 'Güler Hirsch',
   email: 'gulerhirsch@gmail.com',
-  phone: '',
+  phone: '',               // empty: no phone line is shown
   instagram: 'guler.hirsch', // account name; empty hides the links
   street: 'Hochstr. 15',
   city: '83278 Traunstein',
-  taxNote: '',             // VAT ID, or a small-business (§ 19 UStG) note, if applicable
+  taxNote: '',             // empty: no VAT line is shown; VAT ID, or a small-business (§ 19 UStG) note, if applicable
 
   hostingProvider: 'GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA)',
 
