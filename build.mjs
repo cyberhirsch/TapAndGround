@@ -41,7 +41,7 @@ const head = (lang, title, desc, prefix, alt = '') => `<!DOCTYPE html>
 <link rel="stylesheet" href="${prefix}style.css">
 ${alt}</head>`;
 
-const insta = label => c.instagram ? `<a href="https://www.instagram.com/${esc(c.instagram)}/" rel="me noopener">${esc(label)}</a>` : '';
+const insta = () => c.instagram ? `<a href="https://www.instagram.com/${esc(c.instagram)}/" rel="me noopener" class="insta" aria-label="Instagram: @${esc(c.instagram)}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle class="dot" cx="17.4" cy="6.6" r="1.3"/></svg></a>` : '';
 const eftLogo = '<img class="eft-logo" src="../images/eft-international.png" width="278" height="175" alt="EFT International">';
 const invite = t => `<section class="invite"><div class="wrap"><h2>${esc(t.invite.title)}</h2><div><p>${esc(t.invite.text)}</p><a class="button dark" href="${t.pages.contact}?topic=intro">${esc(t.invite.cta)}</a></div></div></section>`;
 
@@ -81,7 +81,7 @@ ${main}
 </form></div></section>
 <div class="wrap foot">
 <p class="disclaimer"><strong>${esc(t.disclaimer[0])}:</strong> ${esc(t.disclaimer[1])}</p>
-<p class="legal-link"><span>© ${esc(c.siteName)}</span>${insta('Instagram')}<a href="${t.pages.legal}">${esc(t.legalLink)}</a><a lang="de" hreflang="de" href="../de/impressum.html">Deutsch: Impressum & Datenschutz</a></p>
+<p class="legal-link"><span>© ${esc(c.siteName)}</span>${insta()}<a href="${t.pages.legal}">${esc(t.legalLink)}</a><a lang="de" hreflang="de" href="../de/impressum.html">Deutsch: Impressum & Datenschutz</a></p>
 </div>
 </footer>
 <script src="../site.js" defer></script>${key === 'services' ? '\n<script src="../next-session.js" defer></script>' : ''}
@@ -106,7 +106,7 @@ ${invite(t)}`,
 <section class="faq wrap"><h2>${esc(t.services.faq.title)}</h2><dl>${t.services.faq.list.map(([q, a]) => `<div><dt>${esc(q)}</dt><dd>${esc(a)}</dd></div>`).join('')}</dl></section>`,
   blog: t => `<div class="wrap bloglist"><h1>${esc(t.blog.title)}</h1><article><h2><a href="${t.pages.post}">${esc(t.post.title)}</a></h2><p>${esc(t.post.body[0])}</p><a class="more" href="${t.pages.post}">${esc(t.blog.read)}</a></article></div>`,
   post: t => `<article class="wrap prose post"><p><a class="more" href="${t.pages.blog}">${esc(t.blog.back)}</a></p><h1>${esc(t.post.title)}</h1>${paras(t.post.body)}</article>${invite(t)}`,
-  contact: t => { const k = t.contact; return `<div class="wrap contact"><div><h1>${esc(k.title)}</h1><p class="big">${esc(k.text)}</p>${c.email ? `<p>${esc(k.direct)}<br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>` : ''}${c.instagram ? `<p>${esc(k.insta)}<br>${insta('@' + c.instagram)}</p>` : ''}</div>
+  contact: t => { const k = t.contact; return `<div class="wrap contact"><div><h1>${esc(k.title)}</h1><p class="big">${esc(k.text)}</p>${c.email ? `<p>${esc(k.direct)}<br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>` : ''}${c.instagram ? `<p>${esc(k.insta)}<br>${insta()}</p>` : ''}</div>
 <form data-form="contact" action="${esc(c.formEndpoint)}" method="post" data-mail="${esc(c.email)}" data-off="${esc(k.off)}" data-mailmsg="${esc(k.mail)}" data-sent="${esc(k.sent)}" data-fail="${esc(k.fail)}">
 <label for="name">${esc(k.name)}</label><input id="name" name="name" autocomplete="name" required>
 <label for="email">${esc(k.email)}</label><input id="email" name="email" type="email" autocomplete="email" required>
