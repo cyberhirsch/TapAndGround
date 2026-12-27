@@ -45,7 +45,7 @@ export default {
       ['Do I have to be an artist or an academic?', 'No. Artistic and academic work is my focus, but you are welcome with other topics, too.'],
       ['How many sessions will I need?', 'That is different for everyone. New habits take time, so EFT works best over several sessions. We can talk about what makes sense for you in the free call.'],
       ['Do I have to tell you everything?', 'No. You decide what you share and how much. We can also tap without you going into the details.'],
-      ['Can I cancel a session?', 'Yes. You can cancel free of charge up to 24 hours before the session. If you cancel later than that, you pay half the price of the session.'],
+      ['Can I cancel a session?', 'Yes. You can cancel free of charge up to 24 hours before the session. If you cancel later than that, you pay half the price of the session. Your legal right of withdrawal is not affected.'],
       ['How do I pay?', 'By bank transfer, before the session.'],
       ['Is this therapy?', 'No. My work is for personal development, stress management and self-regulation. It does not replace a visit to a doctor or psychotherapist, and I do not diagnose or treat illnesses.']] },
     group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll pause together, let go of the day and find some calm.', when: 'First Wednesday of every month at 19:00 (Berlin time), online, in Turkish', next: 'Next session:', cta: 'Ask to join' } },
