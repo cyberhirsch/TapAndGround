@@ -73,7 +73,8 @@ ${main}
 <footer>
 <section class="news"><div class="wrap">
 <div><h2>${esc(n.title)}</h2><p>${esc(n.text)}</p></div>
-<form data-form="newsletter" action="${esc(c.newsletterEndpoint)}" method="post" data-off="${esc(n.off)}">
+<form data-form="newsletter" action="${esc(c.newsletterEndpoint)}" method="post" data-off="${esc(n.off)}" data-sent="${esc(n.sent)}" data-fail="${esc(n.fail)}">
+<p class="trap" aria-hidden="true"><label>Website <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 <label for="news-email">${esc(n.email)}</label>
 <div class="inline"><input id="news-email" name="${esc(c.newsletterEmailField)}" type="email" autocomplete="email" required><button class="button">${esc(n.cta)}</button></div>
 <p class="note">${esc(n.note)} <a href="${t.pages.legal}#privacy">${esc(n.noteLink)}</a>.</p>
@@ -108,6 +109,7 @@ ${invite(t)}`,
   post: t => `<article class="wrap prose post"><p><a class="more" href="${t.pages.blog}">${esc(t.blog.back)}</a></p><h1>${esc(t.post.title)}</h1>${paras(t.post.body)}</article>${invite(t)}`,
   contact: t => { const k = t.contact; return `<div class="wrap contact"><div><h1>${esc(k.title)}</h1><p class="big">${esc(k.text)}</p>${c.email ? `<p>${esc(k.direct)}<br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>` : ''}${c.instagram ? `<p>${esc(k.insta)}<br>${insta()}</p>` : ''}</div>
 <form data-form="contact" action="${esc(c.formEndpoint)}" method="post" data-mail="${esc(c.email)}" data-off="${esc(k.off)}" data-mailmsg="${esc(k.mail)}" data-sent="${esc(k.sent)}" data-fail="${esc(k.fail)}">
+<p class="trap" aria-hidden="true"><label>Website <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 <label for="name">${esc(k.name)}</label><input id="name" name="name" autocomplete="name" required>
 <label for="email">${esc(k.email)}</label><input id="email" name="email" type="email" autocomplete="email" required>
 <label for="topic">${esc(k.topic)}</label><select id="topic" name="topic">${Object.entries(k.topics).map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('')}</select>

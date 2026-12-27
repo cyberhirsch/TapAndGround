@@ -17,11 +17,12 @@ export default {
 
   // Contact form: the URL of a form service. If empty but `email` is set,
   // the form opens a ready-written email in the visitor's mail app instead.
-  formEndpoint: '',
-  formProvider: '',        // name and address, for the privacy policy
+  formEndpoint: 'https://formspree.io/f/mkjbkedz',
+  formProvider: 'Formspree, Inc., USA',        // name and address, for the privacy policy
 
-  // Newsletter: the subscribe URL of a provider with double opt-in.
-  newsletterEndpoint: '',
+  // Newsletter: sign-ups arrive by email through the same form. Confirm each
+  // address by hand (double opt-in) until a real newsletter provider is used.
+  newsletterEndpoint: 'https://formspree.io/f/mkjbkedz',
   newsletterEmailField: 'email',
-  newsletterProvider: '',  // name and address, for the privacy policy
+  newsletterProvider: 'Formspree, Inc., USA',  // name and address, for the privacy policy
 };

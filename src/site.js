@@ -8,13 +8,15 @@ for (const form of document.querySelectorAll('form[data-form]')) {
     const status = form.querySelector('.status');
     const d = form.dataset;
     const connected = form.getAttribute('action');
-    if (d.form === 'newsletter') {
-      if (!connected) { event.preventDefault(); status.textContent = d.off; }
-      return; // a connected provider shows its own confirmation page
-    }
     event.preventDefault();
+    const news = d.form === 'newsletter';
     const data = new FormData(form);
     if (connected) {
+      // Readable topic and subject line in the email that arrives.
+      const chosen = news ? 'Newsletter' : topic.selectedOptions[0].text;
+      data.set('topic', chosen);
+      data.set('language', document.documentElement.lang);
+      data.set('_subject', `Tap & Ground: ${chosen}`);
       const button = form.querySelector('button');
       button.disabled = true;
       try {

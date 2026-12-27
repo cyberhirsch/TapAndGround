@@ -100,6 +100,7 @@ dt { font-size: 1.5rem; } dd { margin: 0; }
 .contact { display: grid; grid-template-columns: 5fr 6fr; gap: 2.5rem clamp(2.5rem, 6vw, 5.5rem); } .big { font-size: 1.2rem; margin-top: 1.4rem; max-width: 26rem; }
 label { display: block; font-weight: 600; margin-bottom: .4rem; }
 input, select, textarea { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 1px solid #947a87; border-radius: .7rem; padding: .75rem .9rem; }
+.trap { position: absolute; left: -999rem; }
 .contact input, .contact select { margin-bottom: 1.3rem; height: 3.2rem; } textarea { resize: vertical; display: block; }
 .note { font-size: .9375rem; color: var(--soft); margin-top: .8rem; } .status { font-weight: 600; margin: 0; }
 .news { background: var(--sage-mid); padding-block: clamp(3rem, 6vw, 4.5rem); }
