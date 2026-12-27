@@ -2,7 +2,7 @@
 // site as highlighted placeholders, so nothing is forgotten before launch.
 export default {
   siteName: 'Tap & Ground',
-  siteUrl: 'https://cyberhirsch.github.io/TapAndGround', // change when there is a domain
+  siteUrl: 'https://tapandground.gulerhirsch.com',
 
   // Legally required in the Impressum
   ownerName: 'Güler Hirsch',
