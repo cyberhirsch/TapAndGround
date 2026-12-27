@@ -8,6 +8,7 @@ export default {
   ownerName: 'Güler Hirsch',
   email: 'gulerhirsch@gmail.com',
   phone: '',
+  instagram: 'guler.hirsch', // account name; empty hides the links
   street: 'Hochstr. 15',
   city: '83278 Traunstein',
   taxNote: '',             // VAT ID, or a small-business (§ 19 UStG) note, if applicable
