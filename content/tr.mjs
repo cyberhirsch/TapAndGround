@@ -35,6 +35,19 @@ export default {
       { topic: 'intro', name: 'İlk Danışma Görüşmesi', detail: '', price: 'Ücretsiz', cta: 'Görüşme isteyin' },
       { topic: 'single', name: 'Bireysel Oturum', detail: '1 × 60 dakikalık EFT seansı', price: '50 Euro', cta: 'Seans için yazın' },
       { topic: 'package', name: '3 Seans Paketi', detail: '3 × 60 dakikalık EFT seansı', saving: 'Üç ayrı seansa göre 30 Euro daha uygun', price: '120 Euro', cta: 'Paket için yazın' }],
+    steps: { title: 'Nasıl ilerliyoruz?', list: [
+      ['Tanışıyoruz', 'Ücretsiz görüşmede sizi buraya getiren konuyu kısaca anlatırsınız. Ben nasıl çalıştığımı açıklarım, siz de aklınıza takılanları sorarsınız. Devam etmek isteyip istemediğinize sonra rahatça karar verirsiniz.'],
+      ['Birlikte vuruş yapıyoruz', 'Zoom’da yaklaşık 60 dakika buluşuruz. Konuyu siz seçersiniz. O konunun şu an düşüncelerinizde ve bedeninizde nasıl hissettirdiğine bakar, noktalar üzerinde adım adım çalışırız. Süreç boyunca size ben rehberlik ederim.'],
+      ['Yöntem sizinle kalıyor', 'Sonunda nelerin değiştiğine birlikte bakarız. Kendi başınıza nasıl vuruş yapacağınızı da öğrenirsiniz; böylece bir gösteriden, sınavdan ya da teslim tarihinden önce kullanabilirsiniz.']] },
+    faq: { title: 'Sık sorulan sorular', list: [
+      ['Daha önce EFT yapmış olmam gerekir mi?', 'Hayır. Noktaları size gösteririm ve her adımda size rehberlik ederim.'],
+      ['Seans için neye ihtiyacım var?', 'Zoom’u açabileceğiniz bir cihaz, düzgün bir internet bağlantısı ve rahatsız edilmeyeceğiniz sessiz bir yer yeterli.'],
+      ['Sanatçı ya da akademisyen olmam şart mı?', 'Hayır. Odağım sanatsal ve akademik çalışmalar, ama başka konularla da gelebilirsiniz.'],
+      ['Kaç seansa ihtiyacım olur?', 'Bu herkes için farklıdır. Yeni alışkanlıklar zaman ister, bu yüzden EFT birkaç seansa yayıldığında daha verimli olur. Size neyin uygun olacağını ücretsiz görüşmede konuşabiliriz.'],
+      ['Her şeyi anlatmak zorunda mıyım?', 'Hayır. Neyi, ne kadar paylaşacağınıza siz karar verirsiniz. Ayrıntılara girmeden de çalışabiliriz.'],
+      ['Seansı iptal edebilir miyim?', 'Evet. Seanstan 24 saat öncesine kadar ücretsiz iptal edebilirsiniz.'],
+      ['Ödemeyi nasıl yaparım?', 'Banka havalesiyle.'],
+      ['Bu bir terapi mi?', 'Hayır. Çalışmalarım kişisel gelişim, stres yönetimi ve öz düzenleme içindir. Doktor ya da psikoterapist görüşmesinin yerini tutmaz; hastalık teşhisi koymam ve tedavi yapmam.']] },
     group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıyoruz. EFT eşliğinde birlikte duraklıyor, günü geride bırakıyor ve sakinleşmeye alan açıyoruz.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), çevrimiçi, Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
   about: { title: 'Hakkımda', storyTitle: 'EFT ile Tanışma Hikâyem', intro: [
     'Uzun yıllar boyunca dünyam sanat ve akademi etrafında kuruldu. Lisansımın ardından, İzmir’deki Dokuz Eylül Üniversitesi’nde Seramik alanında Yüksek Lisans ve Sanatta Yeterlik çalışmalarımı sürdürürken yaklaşık on yıl araştırma görevlisi olarak çalıştım.',

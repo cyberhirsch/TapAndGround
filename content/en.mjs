@@ -35,6 +35,19 @@ export default {
       { topic: 'intro', name: 'Initial Consultation Call', detail: '', price: 'Free', cta: 'Request a call' },
       { topic: 'single', name: 'Individual Session', detail: '1 × 60 minute EFT session', price: '50 Euro', cta: 'Ask about a session' },
       { topic: 'package', name: '3 Session Package', detail: '3 × 60 minute EFT sessions', saving: 'You save 30 Euro compared with three individual sessions', price: '120 Euro', cta: 'Ask about the package' }],
+    steps: { title: 'How it works', list: [
+      ['We get to know each other', 'In a free call, you tell me briefly what is on your mind. I explain how I work, you can ask anything, and then you decide in your own time whether you would like to continue.'],
+      ['We tap together', 'We meet on Zoom for about 60 minutes. You choose the topic. We notice how it feels right now, in your thoughts and in your body, and tap through the points step by step. I guide you the whole time.'],
+      ['You take it with you', 'At the end, we look at what has changed. You also learn how to tap on your own, so you can use it before a performance, an exam or a deadline.']] },
+    faq: { title: 'Common questions', list: [
+      ['Do I need any experience with EFT?', 'No. I show you the points and guide you through every step.'],
+      ['What do I need for a session?', 'A device with Zoom, a stable internet connection and a quiet place where you will not be disturbed.'],
+      ['Do I have to be an artist or an academic?', 'No. Artistic and academic work is my focus, but you are welcome with other topics, too.'],
+      ['How many sessions will I need?', 'That is different for everyone. New habits take time, so EFT works best over several sessions. We can talk about what makes sense for you in the free call.'],
+      ['Do I have to tell you everything?', 'No. You decide what you share and how much. We can also tap without you going into the details.'],
+      ['Can I cancel a session?', 'Yes. You can cancel free of charge up to 24 hours before the session.'],
+      ['How do I pay?', 'By bank transfer.'],
+      ['Is this therapy?', 'No. My work is for personal development, stress management and self-regulation. It does not replace a visit to a doctor or psychotherapist, and I do not diagnose or treat illnesses.']] },
     group: { title: 'Monthly Online Free Tapping Sessions', text: 'Step out of the daily rush once a month in a small group. Through guided tapping, we’ll pause together, let go of the day and find some calm.', when: 'First Wednesday of every month at 19:00 (Berlin time), online, in Turkish', next: 'Next session:', cta: 'Ask to join' } },
   about: { title: 'About Me', storyTitle: 'My Story of Discovering EFT', intro: [
     'For many years, my world revolved around art and academia. After my undergraduate degree, I worked as a research assistant for about ten years while pursuing my master’s and Proficiency in Art (Sanatta Yeterlik) studies in Ceramics at Dokuz Eylül University in İzmir.',
