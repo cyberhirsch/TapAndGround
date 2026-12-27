@@ -45,8 +45,8 @@ export default {
       ['Sanatçı ya da akademisyen olmam şart mı?', 'Hayır. Odağım sanatsal ve akademik çalışmalar, ama başka konularla da gelebilirsiniz.'],
       ['Kaç seansa ihtiyacım olur?', 'Bu herkes için farklıdır. Yeni alışkanlıklar zaman ister, bu yüzden EFT birkaç seansa yayıldığında daha verimli olur. Size neyin uygun olacağını ücretsiz görüşmede konuşabiliriz.'],
       ['Her şeyi anlatmak zorunda mıyım?', 'Hayır. Neyi, ne kadar paylaşacağınıza siz karar verirsiniz. Ayrıntılara girmeden de çalışabiliriz.'],
-      ['Seansı iptal edebilir miyim?', 'Evet. Seanstan 24 saat öncesine kadar ücretsiz iptal edebilirsiniz.'],
-      ['Ödemeyi nasıl yaparım?', 'Banka havalesiyle.'],
+      ['Seansı iptal edebilir miyim?', 'Evet. Seanstan 24 saat öncesine kadar ücretsiz iptal edebilirsiniz. Daha geç iptallerde seans ücretinin yarısını ödersiniz.'],
+      ['Ödemeyi nasıl yaparım?', 'Seanstan önce, banka havalesiyle.'],
       ['Bu bir terapi mi?', 'Hayır. Çalışmalarım kişisel gelişim, stres yönetimi ve öz düzenleme içindir. Doktor ya da psikoterapist görüşmesinin yerini tutmaz; hastalık teşhisi koymam ve tedavi yapmam.']] },
     group: { title: 'Aylık Çevrimiçi Ücretsiz EFT Seansları', text: 'Ayda bir kez küçük bir grupla günlük koşuşturmanın dışına çıkıyoruz. EFT eşliğinde birlikte duraklıyor, günü geride bırakıyor ve sakinleşmeye alan açıyoruz.', when: 'Her ayın ilk çarşambası, saat 19.00 (Berlin saati), çevrimiçi, Türkçe', next: 'Sonraki seans:', cta: 'Katılmak için yazın' } },
   about: { title: 'Hakkımda', storyTitle: 'EFT ile Tanışma Hikâyem', intro: [
