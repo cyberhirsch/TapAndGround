@@ -78,6 +78,7 @@ dt { font-size: 1.5rem; } dd { margin: 0; }
 .offers { list-style: none; padding: 0; margin: 3.5rem 0 0; border-bottom: 1px solid var(--line); }
 .offers li { display: grid; grid-template-columns: 1fr 9rem 13rem; gap: .5rem 2rem; align-items: baseline; padding: 1.8rem 0; border-top: 1px solid var(--line); }
 .offers h2 { font-size: 1.65rem; } .offers p { margin: .35rem 0 0; color: var(--soft); }
+.offers .saving { color: var(--berry); font-weight: 600; }
 .offers .price { font-size: 1.65rem; color: var(--ink); margin: 0; } .offers .more { text-align: right; }
 
 .bloglist article { margin-top: 3rem; max-width: 46rem; } .bloglist h2 { margin-bottom: 1rem; } .bloglist h2 a { color: var(--ink); }

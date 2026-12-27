@@ -44,11 +44,18 @@ ${alt}</head>`;
 const eftLogo = '<img class="eft-logo" src="../images/eft-international.png" width="278" height="175" alt="EFT International">';
 const invite = t => `<section class="invite"><div class="wrap"><h2>${esc(t.invite.title)}</h2><div><p>${esc(t.invite.text)}</p><a class="button dark" href="${t.pages.contact}?topic=intro">${esc(t.invite.cta)}</a></div></div></section>`;
 
+// Title, text and picture shown when a link is shared (WhatsApp, Facebook, LinkedIn ...).
+const share = (t, o, key, base) => Object.entries({
+  'og:type': key === 'post' ? 'article' : 'website', 'og:site_name': c.siteName, 'og:title': t.meta[key][0], 'og:description': t.meta[key][1],
+  'og:url': `${base}/${t.code}/${t.pages[key]}`, 'og:locale': t.locale, 'og:locale:alternate': o.locale,
+  'og:image': `${base}/images/share.jpg`, 'og:image:width': 1200, 'og:image:height': 630, 'og:image:alt': t.shareAlt,
+}).map(([k, v]) => `<meta property="${k}" content="${esc(v)}">\n`).join('') + '<meta name="twitter:card" content="summary_large_image">\n';
+
 function page(t, key, main) {
   const o = langs[t.other];
   const [title, desc] = t.meta[key];
   const base = c.siteUrl.replace(/\/$/, '');
-  const alt = base ? `<link rel="canonical" href="${base}/${t.code}/${t.pages[key]}">\n` + [t, o].map(l => `<link rel="alternate" hreflang="${l.code}" href="${base}/${l.code}/${l.pages[key]}">\n`).join('') : '';
+  const alt = base ? `<link rel="canonical" href="${base}/${t.code}/${t.pages[key]}">\n` + [t, o].map(l => `<link rel="alternate" hreflang="${l.code}" href="${base}/${l.code}/${l.pages[key]}">\n`).join('') + share(t, o, key, base) : '';
   const current = key === 'post' ? 'blog' : key;
   const n = t.newsletter;
   return `${head(t.code, key === 'home' ? `${c.siteName}: ${title}` : `${title} | ${c.siteName}`, desc, '../', alt)}
@@ -92,7 +99,7 @@ ${invite(t)}`,
   about: t => `<div class="wrap about"><figure class="portrait"><img src="../images/guler-hirsch.jpg" width="1100" height="1100" alt="${esc(c.ownerName)}"></figure>
 <div class="prose"><h1>${esc(t.about.title)}</h1>${paras(t.about.intro)}<h2>${esc(t.about.storyTitle)}</h2>${paras(t.about.story)}</div></div>${invite(t)}`,
   services: t => `<div class="wrap services"><div class="lead"><h1>${esc(t.services.title)}</h1><div>${paras(t.services.body)}</div></div>
-<ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>
+<ul class="offers">${t.services.offers.map(o => `<li><div><h2>${esc(o.name)}</h2>${o.detail ? `<p>${esc(o.detail)}</p>` : ''}${o.saving ? `<p class="saving">${esc(o.saving)}</p>` : ''}</div><p class="price">${esc(o.price)}</p><a class="more" href="${t.pages.contact}?topic=${o.topic}">${esc(o.cta)}</a></li>`).join('')}</ul></div>
 <section class="group"><div class="wrap"><h2>${esc(t.services.group.title)}</h2><div><p>${esc(t.services.group.text)}</p><p class="when"><strong>${esc(t.services.group.when)}</strong><span data-next-session hidden><br>${esc(t.services.group.next)} <time></time></span></p><a class="button" href="${t.pages.contact}?topic=group">${esc(t.services.group.cta)}</a></div></div></section>`,
   blog: t => `<div class="wrap bloglist"><h1>${esc(t.blog.title)}</h1><article><h2><a href="${t.pages.post}">${esc(t.post.title)}</a></h2><p>${esc(t.post.body[0])}</p><a class="more" href="${t.pages.post}">${esc(t.blog.read)}</a></article></div>`,
   post: t => `<article class="wrap prose post"><p><a class="more" href="${t.pages.blog}">${esc(t.blog.back)}</a></p><h1>${esc(t.post.title)}</h1>${paras(t.post.body)}</article>${invite(t)}`,
@@ -122,9 +129,16 @@ for (const t of Object.values(langs)) for (const key of Object.keys(t.pages)) wr
 for (const l of ['en', 'tr']) writeFileSync(`dist/${l}/eft.html`, `<!DOCTYPE html><html lang="${l}"><meta charset="utf-8"><title>${esc(c.siteName)}</title><meta http-equiv="refresh" content="0; url=index.html#eft"><a href="index.html#eft">${esc(c.siteName)}</a></html>`);
 writeFileSync('dist/de/impressum.html', `${head('de', `Impressum & Datenschutz | ${c.siteName}`, 'Impressum und Datenschutzerklärung.', '../')}
 <body><header class="top"><div class="wrap"><a class="brand" href="../en/index.html">${logo('../')}</a><nav><a lang="en" href="../en/index.html">English</a><a lang="tr" href="../tr/index.html">Türkçe</a></nav></div></header><main id="main">${legalBody('de')}</main></body></html>`);
-writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '')}
+writeFileSync('dist/index.html', `${head('en', c.siteName, en.meta.home[1], '', c.siteUrl ? share(en, tr, 'home', c.siteUrl.replace(/\/$/, '')) : '')}
 <body class="choose"><script>location.replace((navigator.language||'').toLowerCase().startsWith('tr')?'tr/index.html':'en/index.html')</script>
 <main><h1>${logo('')}</h1><p><a href="en/index.html">English</a> <a lang="tr" href="tr/index.html">Türkçe</a></p></main></body></html>`);
+// Page list for search engines.
+if (c.siteUrl) {
+  const base = c.siteUrl.replace(/\/$/, '');
+  const urls = Object.values(langs).flatMap(t => Object.keys(t.pages).map(key => `<url><loc>${base}/${t.code}/${t.pages[key]}</loc>${[t, langs[t.other]].map(l => `<xhtml:link rel="alternate" hreflang="${l.code}" href="${base}/${l.code}/${l.pages[key]}"/>`).join('')}</url>`));
+  writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
+  writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
+}
 copyFileSync('src/favicon.svg', 'dist/favicon.svg');
 for (const f of ['style.css', 'site.js', 'next-session.js']) copyFileSync(`src/${f}`, `dist/${f}`);
 cpSync('src/images', 'dist/images', { recursive: true });
